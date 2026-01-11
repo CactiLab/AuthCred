@@ -1,5 +1,5 @@
 # AuthCred
 
-## Compile AuthCred Kernel
+The `src` directory contains kernel source code and instructions for compilation.
 
-The patch file `0001-my-patch.patch` is for this repo: https://github.com/AsahiLinux/linux/tree/asahi-6.5-14 (tag: asahi-6.5-14).
+The `evaulation` directory contains instructions for running experiments.
