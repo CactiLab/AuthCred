@@ -94,5 +94,5 @@ Setup Initramfs:
 sudo mkinitcpio -k <new-kernel-version> -g /boot/initramfs-mykernel.img
 sudo mkinitcpio -k <new-kernel-version> -g /boot/initramfs-mykernel-edge.img
 ```
-The <new-kernel-version> can be found in /usr/lib/modules/, for example, 6.5.14-asahi-mykernel-ARCH.
+The `<new-kernel-version>` can be found in /usr/lib/modules/, for example, 6.5.14-asahi-mykernel-ARCH.
 Then, reboot your computer, and you should find `6.5.14-asahi-mykernel` in the grub.
