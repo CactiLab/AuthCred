@@ -40,10 +40,22 @@ taskset -c 4-7 ./lmbench/bin/bw_unix -N 1
 
 ### Phoronix
 We used `phoronix-test-suite-10.8.4`.
+Go to the instllation directory and run the `phoronix-test-suite` program.
+
+Please install tests first using the command:
+```shell
+./phoronix-test-suite install <test_case>
+# for example, ./phoronix-test-suite install pts/build-php
+```
+To run a test case:
+```shell
+./phoronix-test-suite run <test_case>
+# for example, ./phoronix-test-suite run pts/build-php
+```
+Some test cases require you to select options, follow the instruction after the `#` sign in the test cases list.
 
 Test cases:
 ```
-pts/apache      # 20
 pts/build-php
 pts/c-ray       # 1080
 pts/cyclictest
