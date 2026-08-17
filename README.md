@@ -229,3 +229,26 @@ It doesn't mean we use the root use to open and read `/etc/shadow` directly.
 ## Want to Read AuthCred Code?
 Currently, we only have patch files, which is not read-friendly.
 To get the full code, please get the original Asahi kernel code and apply the patch files.
+
+## Evaluation
+### lmbench
+```url
+https://github.com/intel/lmbench.git
+```
+commit hash:
+```shell
+701c6c35b0270d4634fb1dc5272721340322b8ed
+```
+
+### nbench
+```url
+http://www.math.utah.edu/\~mayer/linux/nbench-byte-2.2.3.tar.gz
+
+```
+
+### apache httpd
+2.4.66
+
+### phoronix
+10.8.4
+https://github.com/phoronix-test-suite/phoronix-test-suite/releases/download/v10.8.4/phoronix-test-suite-10.8.4.tar.gz
