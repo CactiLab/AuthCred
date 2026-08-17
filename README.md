@@ -232,23 +232,30 @@ To get the full code, please get the original Asahi kernel code and apply the pa
 
 ## Evaluation
 ### lmbench
-```url
 https://github.com/intel/lmbench.git
-```
-commit hash:
+
+commit hash we used:
 ```shell
 701c6c35b0270d4634fb1dc5272721340322b8ed
 ```
+```shell
+git clone https://github.com/intel/lmbench.git
+cd lmbench
+git checkout 701c6c35b0270d4634fb1dc5272721340322b8ed
+```
+`authcred-evaluation/lmbench/lat_syscall.c` contains the cred syscall benchmarks we added.
+You can use this source file when compiling lmbench.
+
 
 ### nbench
-```url
 http://www.math.utah.edu/\~mayer/linux/nbench-byte-2.2.3.tar.gz
 
-```
-
 ### apache httpd
+
 2.4.66
 
 ### phoronix
+
 10.8.4
+
 https://github.com/phoronix-test-suite/phoronix-test-suite/releases/download/v10.8.4/phoronix-test-suite-10.8.4.tar.gz
