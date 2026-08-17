@@ -1,7 +1,7 @@
 import statistics
 
 def main():
-    path = './results/nbench/authcred.txt'
+    path = 'results to nbench results'
     acc = []
     for i in range(10):
         acc.append([])

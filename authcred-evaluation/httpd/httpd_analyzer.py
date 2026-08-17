@@ -26,8 +26,7 @@ def print_res(label, l):
 
 def main():
     mean_list = []
-    root_dir = './results/httpd/baseline'
-    # root_dir = '../ccs26/'
+    root_dir = 'path to the output of httpd'
     file_name = 'httpd_1000_1000'
     m = print_res(file_name, one_file(root_dir + '/' + file_name + '.txt'))
     mean_list.append(m)

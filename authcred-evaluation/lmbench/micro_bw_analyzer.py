@@ -2,8 +2,7 @@ from pathlib import Path
 import statistics
 
 # Define the root directory to search
-root_dir = Path("./results/bw/baseline")
-# root_dir = Path("./debug")
+root_dir = Path("path to the bandwidth results output")
 
 acc = []
 for i in range(6):

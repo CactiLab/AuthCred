@@ -2,9 +2,7 @@ from pathlib import Path
 import statistics
 
 # Define the root directory to search
-# root_dir = Path("./results/micro/authcred")
-# root_dir = Path("./results/lat/baseline")
-root_dir = Path("./t2_lat_gid_authcred")
+root_dir = Path("path to the latency results")
 
 acc = []
 for i in range(23):
