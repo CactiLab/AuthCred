@@ -332,6 +332,22 @@ pts/stress-ng
 ### io_uring
 
 If you don't have ```fio``` installed, you can either donwload it from a package manager like pacman or compile it from the source.
+Make sure you can run ```fio``` directly from your terminal.
 
 We compiled using this repo: https://github.com/axboe/fio.git (commit hash: c76c61b0fbe1b90a7886b8790805cf9903285074)
 
+We ran the evaluation script 20 times for both baseline and Authcred in the following order:
+
+```shell
+cd authcred-evaluation/iouring
+mkdir results
+# reboot to authcred
+authcred-evaluation/iouring/run-tests-sessions.sh authcred session1 5
+# reboot to baseline
+authcred-evaluation/iouring/run-tests-sessions.sh baseline session1 5
+# reboot to baseline
+authcred-evaluation/iouring/run-tests-sessions.sh baseline session2 5
+# reboot to authcred
+authcred-evaluation/iouring/run-tests-sessions.sh authcred session2 5
+python authcred-evaluation/analyze-sessions-1.py
+```
