@@ -328,3 +328,10 @@ pts/schbench
 system/sqlite
 pts/stress-ng
 ```
+
+### io_uring
+
+If you don't have ```fio``` installed, you can either donwload it from a package manager like pacman or compile it from the source.
+
+We compiled using this repo: https://github.com/axboe/fio.git (commit hash: c76c61b0fbe1b90a7886b8790805cf9903285074)
+
