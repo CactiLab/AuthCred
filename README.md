@@ -5,7 +5,7 @@ This repo contains the artifact of AuthCred. Please read this file before explor
 - `authcred-implementation`: The implementation code of AuthCred
     - `authcred.patch`: This is the `git diff` file based on the Asahi Linux 6.5-14
 - `authcred-evaluation`: Evaluation scripts, and customized evaluation programs
-- `cve-2023-2163-experiment`:  
+- `cve-2023-2163-experiment`: The POC exploit of CVE-2023-2163
 
 ## How to Run AuthCred?
 
@@ -230,7 +230,28 @@ It doesn't mean we use the root use to open and read `/etc/shadow` directly.
 Currently, we only have patch files, which is not read-friendly.
 To get the full code, please get the original Asahi kernel code and apply the patch files.
 
+### Clone the Original Code Repo
+As the repo has too many commit logs, you may need to use `--depth 1` to save storage and cloning time.
+```shell
+mkdir linux
+cd linux
+git init
+git remote add origin https://github.com/AsahiLinux/linux.git
+git fetch --depth 1 origin f159fe3bd698c08338848acd148fb1bc54ab88d4
+git checkout FETCH_HEAD
+```
+
+### Apply the Patch
+```shell
+cd linux
+git apply authcred-implementation/authcred.patch
+```
+
 ## Evaluation
+
+You can find all evaluation scripts in the `authcred-evaluation` directory.
+
+
 ### lmbench
 https://github.com/intel/lmbench.git
 
@@ -246,16 +267,64 @@ git checkout 701c6c35b0270d4634fb1dc5272721340322b8ed
 `authcred-evaluation/lmbench/lat_syscall.c` contains the cred syscall benchmarks we added.
 You can use this source file when compiling lmbench.
 
-
 ### nbench
-http://www.math.utah.edu/\~mayer/linux/nbench-byte-2.2.3.tar.gz
+Version: 2.2.3
+
+Download at:
+http://www.math.utah.edu/~mayer/linux/nbench-byte-2.2.3.tar.gz
 
 ### apache httpd
+Version: 2.4.66
 
-2.4.66
+Download at:
+https://archive.apache.org/dist/httpd/httpd-2.4.66.tar.gz
+
+Create test files:
+```shell
+# Go to your Apache document root
+cd /usr/local/apache2/htdocs/
+# Create a 1KB file
+sudo dd if=/dev/urandom of=1kb.bin bs=1K count=1
+# Create a 10KB file
+sudo dd if=/dev/urandom of=10kb.bin bs=1K count=10
+# Create a 1000KB file
+sudo dd if=/dev/urandom of=1000kb.bin bs=1K count=1000
+```
+
+Open the Apache service before doing the httpd requests.
+
+```shell
+sudo /usr/local/apache2/bin/apachectl start # start the Apache server
+sudo /usr/local/apache2/bin/apachectl stop  # stop the Apache server
+```
 
 ### phoronix
+Version: 10.8.4
 
-10.8.4
-
+Download at: 
 https://github.com/phoronix-test-suite/phoronix-test-suite/releases/download/v10.8.4/phoronix-test-suite-10.8.4.tar.gz
+
+Test cases:
+```shell
+pts/build-php
+pts/c-ray
+pts/cyclictest
+pts/encode-flac
+pts/encode-mp3
+pts/fhourstones
+pts/git
+pts/hadoop
+pts/hackbench
+pts/java-jmh
+pts/luajit
+pts/nginx
+pts/openssl
+pts/pgbench
+pts/phpbench
+pts/compress-pbzip2
+pts/polybench-c
+pts/pybench
+pts/schbench
+system/sqlite
+pts/stress-ng
+```

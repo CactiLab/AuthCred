@@ -1,16 +1,14 @@
 from pathlib import Path
 import statistics
 
-# Define the root directory to search
 root_dir = Path("path to the bandwidth results output")
 
 acc = []
 for i in range(6):
     acc.append([])
 
-# rglob("*") finds everything recursively
 for path in root_dir.rglob("*"):
-    if path.is_file():  # Filter to ensure it's a file, not a directory
+    if path.is_file():
         print(path)
         f = open(path)
         new_item_switch = False

@@ -1,4 +1,4 @@
-for i in {1..25}; do
+for i in {1..100}; do
     echo "running loop #$i"
     taskset -c 4-7 /lmbench/bin/lat_syscall -N 100 null
     echo "-----"
@@ -30,22 +30,13 @@ for i in {1..25}; do
     echo "-----"
     taskset -c 4-7 /lmbench/bin/lat_syscall -N 100 getegid
     echo "-----"
-    taskset -c 4-7 /lmbench/bin/lat_syscall -N 100 getresuid
-    echo "-----"
-    taskset -c 4-7 /lmbench/bin/lat_syscall -N 100 getresgid
-    echo "-----"
     taskset -c 4-7 /lmbench/bin/lat_syscall -N 100 setuid
     echo "-----"
     taskset -c 4-7 /lmbench/bin/lat_syscall -N 100 setgid
     echo "-----"
-    taskset -c 4-7 /lmbench/bin/lat_syscall -N 100 setresuid
-    echo "-----"
-    taskset -c 4-7 /lmbench/bin/lat_syscall -N 100 setresgid
-    echo "-----"
     taskset -c 4-7 /lmbench/bin/lat_syscall -N 100 capget
     echo "-----"
     taskset -c 4-7 /lmbench/bin/lat_syscall -N 100 capset
-
     echo ""
 
 done
