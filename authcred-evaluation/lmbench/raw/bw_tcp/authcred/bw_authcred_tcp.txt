@@ -1,0 +1,60 @@
+running loop #1
+0.065536 11107.00 MB/sec
+
+running loop #2
+0.065536 10888.92 MB/sec
+
+running loop #3
+0.065536 11205.22 MB/sec
+
+running loop #4
+0.065536 10901.69 MB/sec
+
+running loop #5
+0.065536 10998.63 MB/sec
+
+running loop #6
+0.065536 10658.89 MB/sec
+
+running loop #7
+0.065536 11388.50 MB/sec
+
+running loop #8
+0.065536 11148.68 MB/sec
+
+running loop #9
+0.065536 11342.77 MB/sec
+
+running loop #10
+0.065536 11579.49 MB/sec
+
+running loop #11
+0.065536 10891.90 MB/sec
+
+running loop #12
+0.065536 10333.33 MB/sec
+
+running loop #13
+0.065536 10970.68 MB/sec
+
+running loop #14
+0.065536 11024.64 MB/sec
+
+running loop #15
+0.065536 10895.53 MB/sec
+
+running loop #16
+0.065536 11256.31 MB/sec
+
+running loop #17
+0.065536 11179.22 MB/sec
+
+running loop #18
+0.065536 10619.65 MB/sec
+
+running loop #19
+0.065536 11155.32 MB/sec
+
+running loop #20
+0.065536 11059.94 MB/sec
+
