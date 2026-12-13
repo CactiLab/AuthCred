@@ -25,7 +25,7 @@ for path in root_dir.rglob("*"):
                 new_item_switch = True
                 item_indicator += 1
             else:
-                if item_indicator in [4, 5]:
+                if ':' in line:
                     t1 = line[line.find(': ') + 2:]
                     t2 = t1[:t1.find(' ')]
                     acc[item_indicator].append(float(t2.strip()))

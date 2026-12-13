@@ -1,9 +1,6 @@
-/lmbench/bin/bw_tcp -s
 for i in {1..20}; do
     echo "running loop #$i"
     taskset -c 4-7 /lmbench/bin/bw_mmap_rd -N 100 128m open2close sample_file_path
-    echo "-----"
-    taskset -c 4-7 /lmbench/bin/bw_tcp localhost
     echo "-----"
     taskset -c 4-7 /lmbench/bin/bw_file_rd -N 100 128m open2close sample_file_path
     echo "-----"
@@ -14,4 +11,3 @@ for i in {1..20}; do
     taskset -c 4-7 /lmbench/bin/bw_pipe -N 100
     echo ""
 done
-/lmbench/bin/bw_tcp -S localhost
