@@ -1,0 +1,18 @@
+  <Result>
+    <Identifier>pts/git-1.1.0</Identifier>
+    <Title>Git</Title>
+    <AppVersion></AppVersion>
+    <Arguments></Arguments>
+    <Description>Time To Complete Common Git Commands</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q - Apple M1</Identifier>
+        <Value>44.420</Value>
+        <RawString>44.409:44.435:44.417</RawString>
+        <JSON>{"install-footnote":"git version 2.48.1","test-run-times":"44.41:44.44:44.42"}</JSON>
+      </Entry>
+    </Data>
+  </Result>

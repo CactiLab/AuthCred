@@ -1,0 +1,18 @@
+  <Result>
+    <Identifier>pts/openssl-4.0.0</Identifier>
+    <Title>OpenSSL</Title>
+    <AppVersion>4.0</AppVersion>
+    <Arguments>rsa4096</Arguments>
+    <Description>Algorithm: RSA4096</Description>
+    <Scale>verify/s</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>Apple M1</Identifier>
+        <Value>59762.6</Value>
+        <RawString>83034.6:59819.6:58020.1:57956.7:56862.4:56492:55388.5:55015.4:55274.4</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-pthread -O3 -lssl -lcrypto -ldl"},"test-run-times":"311.05:311.27:311.15:312.20:308.49:310.93:308.46:310.11:312.96"}</JSON>
+      </Entry>
+    </Data>
+  </Result>

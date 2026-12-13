@@ -1,0 +1,18 @@
+ <Result>
+    <Identifier>pts/build-php-1.8.0</Identifier>
+    <Title>Timed PHP Compilation</Title>
+    <AppVersion>8.4.9</AppVersion>
+    <Arguments></Arguments>
+    <Description>Time To Compile</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q - Apple M1</Identifier>
+        <Value>202.163</Value>
+        <RawString>149.101:186.474:198.542:198.837:206.957:206.109:208.666:212.925:215.123:214.072:213.008:216.147</RawString>
+        <JSON>{"test-run-times":"149.10:186.47:198.54:198.84:206.96:206.11:208.67:212.92:215.12:214.07:213.01:216.15"}</JSON>
+      </Entry>
+    </Data>
+  </Result>

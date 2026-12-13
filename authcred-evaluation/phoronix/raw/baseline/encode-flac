@@ -1,0 +1,18 @@
+  <Result>
+    <Identifier>pts/encode-flac-1.9.0</Identifier>
+    <Title>FLAC Audio Encoding</Title>
+    <AppVersion>1.5</AppVersion>
+    <Arguments></Arguments>
+    <Description>WAV To FLAC</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q - Apple M1</Identifier>
+        <Value>58.730</Value>
+        <RawString>52.93:57.631:58.383:58.603:58.048:59.098:58.33:59.212:59.275:59.489:59.642:59.859:59.849:60.358:60.246</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CXX","compiler":"g++","compiler-options":"-O3 -fvisibility=hidden -logg -lpthread -lm -pthread"},"test-run-times":"52.93:57.63:58.38:58.60:58.05:59.10:58.33:59.21:59.27:59.49:59.64:59.86:59.85:60.36:60.25"}</JSON>
+      </Entry>
+    </Data>
+  </Result>

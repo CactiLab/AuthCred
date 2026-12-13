@@ -1,0 +1,19 @@
+  <Result>
+    <Identifier>pts/nginx-3.1.0</Identifier>
+    <Title>nginx</Title>
+    <AppVersion>1.30</AppVersion>
+    <Arguments>-c 20</Arguments>
+    <Description>Connections: 20</Description>
+    <Scale>Requests Per Second</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>Apple M1</Identifier>
+        <Value>21194.08</Value>
+        <RawString>32804.54:23753.79:21935.6:21300.58:20716.63:20445.63:20130.16:19987.82:19923.19:19574.89:19555.96:19481.44:19510.8:19529.78:19260.39</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-lluajit-5.1 -lm -lssl -lcrypto -lpthread -ldl -std=c99 -O2"},"test-run-times":"90.10:90.13:90.12:90.11:90.11:90.11:90.12:90.11:90.10:90.11:90.12:90.11:90.11:90.12:90.11"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+

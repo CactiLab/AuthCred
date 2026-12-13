@@ -1,0 +1,18 @@
+ <Result>
+    <Identifier>pts/c-ray-2.0.0</Identifier>
+    <Title>C-Ray</Title>
+    <AppVersion>2.0</AppVersion>
+    <Arguments>-s 1920x1080 -r 16</Arguments>
+    <Description>Resolution: 1080p - Rays Per Pixel: 16</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>Apple M1</Identifier>
+        <Value>199.977</Value>
+        <RawString>116.385:177.491:191.779:198.652:202.832:207.469:210.939:214.179:217.047:218.364:221.552:223.033</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-lpthread -lm"},"test-run-times":"116.67:177.65:191.94:198.82:202.98:207.63:211.10:214.34:217.22:218.53:221.70:223.18"}</JSON>
+      </Entry>
+    </Data>
+  </Result>

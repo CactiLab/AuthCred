@@ -1,0 +1,1 @@
+Linux gao-macbookair 6.5.0-asahi-14-3-ARCH #91 SMP PREEMPT_DYNAMIC Thu, 06 Aug 2026 05:50:06 +0000 aarch64 GNU/Linux

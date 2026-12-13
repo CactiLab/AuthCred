@@ -1,0 +1,18 @@
+ <Result>
+    <Identifier>pts/schbench-1.2.0</Identifier>
+    <Title>Schbench</Title>
+    <AppVersion>2023-04-21</AppVersion>
+    <Arguments>-m 1 -F 128</Arguments>
+    <Description>Message Threads: 1 - Cache Footprint: 128 kb - Locking: Yes</Description>
+    <Scale>RPS</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q - Apple M1</Identifier>
+        <Value>2327.49</Value>
+        <RawString>3288.13:2687.7:2424.13:2330.57:2262.3:2249.67:2232.23:2234.03:2211.37:2180:2178.73:2164.37:2164.27:2154:2150.83</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-O2 -lpthread -lm"},"test-run-times":"30.01:30.01:30.01:30.01:30.01:30.01:30.01:30.01:30.01:30.01:30.01:30.01:30.01:30.01:30.01"}</JSON>
+      </Entry>
+    </Data>
+  </Result>

@@ -1,0 +1,19 @@
+ <Result>
+    <Identifier>pts/stress-ng-1.13.0</Identifier>
+    <Title>Stress-NG</Title>
+    <AppVersion>0.18.09</AppVersion>
+    <Arguments>--cpu -1 --cpu-method all --no-rand-seed</Arguments>
+    <Description>Test: CPU Stress</Description>
+    <Scale>Bogo Ops/s</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q - Apple M1</Identifier>
+        <Value>1523.11</Value>
+        <RawString>1993.96:1654.97:1548.01:1501.71:1490.18:1486.49:1471.23:1459.08:1455.66:1466.15:1463.59:1484.44:1461.72:1456.54:1452.97</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CXX","compiler":"g++","compiler-options":"-O2 -std=gnu99 -lc -lm"},"test-run-times":"30.07:30.08:30.13:30.08:30.03:30.10:30.07:30.04:30.07:30.11:30.16:30.09:30.09:30.09:30.07"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+

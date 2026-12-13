@@ -1,0 +1,18 @@
+  <Result>
+    <Identifier>pts/java-jmh-1.0.1</Identifier>
+    <Title>Java JMH</Title>
+    <AppVersion></AppVersion>
+    <Arguments></Arguments>
+    <Description>Throughput</Description>
+    <Scale>Ops/s</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>Apple M1 - llvmpipe - Apple MacBook Air (M1 2020)</Identifier>
+        <Value>6870682268.864</Value>
+        <RawString>8502962501.465:7158153905.579:6847581213.05:6696768399.018:6678967259.988:6530262506.52:6508846934.247:6404821598.818:6507776101.092</RawString>
+        <JSON>{"test-run-times":"502.98:502.71:502.79:502.75:502.78:502.87:502.76:502.74:502.83"}</JSON>
+      </Entry>
+    </Data>
+  </Result>

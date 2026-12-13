@@ -1,0 +1,19 @@
+ <Result>
+    <Identifier>pts/hadoop-1.0.0</Identifier>
+    <Title>Apache Hadoop</Title>
+    <AppVersion>3.3.6</AppVersion>
+    <Arguments>-op create -threads 20 -files 100000</Arguments>
+    <Description>Operation: Create - Threads: 20 - Files: 100000</Description>
+    <Scale>Ops per sec</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q - Apple M1</Identifier>
+        <Value>25861</Value>
+        <RawString>24455.857177794:29429.075927016:25953.802232027:28019.05295601:27404.768429707:25062.656641604:24125.452352232:27144.4082519:21584.286639327:27586.206896552:27019.724398811:26483.050847458:24981.264051961:24715.768660405:23952.095808383</RawString>
+        <JSON>{"test-run-times":"40.34:39.07:39.56:39.43:39.33:39.66:39.80:39.45:40.32:39.38:39.40:39.48:39.81:39.79:39.86"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+  <Result>

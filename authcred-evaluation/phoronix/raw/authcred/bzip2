@@ -1,0 +1,19 @@
+  <Result>
+    <Identifier>pts/compress-pbzip2-1.6.1</Identifier>
+    <Title>Parallel BZIP2 Compression</Title>
+    <AppVersion>1.1.13</AppVersion>
+    <Arguments></Arguments>
+    <Description>FreeBSD-13.0-RELEASE-amd64-memstick.img Compression</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>Apple M1</Identifier>
+        <Value>20.990798</Value>
+        <RawString>17.791091:17.838294:18.630428:19.168413:20.917575:21.580057:22.353228:21.991329:22.678184:22.045085:22.855408:24.040478</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CXX","compiler":"g++","compiler-options":"-O2 -pthread -lbz2 -lpthread"},"test-run-times":"17.89:17.84:18.63:19.17:20.92:21.58:22.36:22.00:22.69:22.05:22.86:24.04"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+

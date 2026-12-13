@@ -1,0 +1,18 @@
+<Result>
+    <Identifier>pts/phpbench-1.1.6</Identifier>
+    <Title>PHPBench</Title>
+    <AppVersion>0.8.1</AppVersion>
+    <Arguments></Arguments>
+    <Description>PHP Benchmark Suite</Description>
+    <Scale>Score</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q - Apple M1</Identifier>
+        <Value>978425</Value>
+        <RawString>977562:979033:978680</RawString>
+        <JSON>{"test-run-times":"20.49:20.45:20.46"}</JSON>
+      </Entry>
+    </Data>
+  </Result>

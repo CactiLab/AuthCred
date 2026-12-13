@@ -1,0 +1,341 @@
+  <Result>
+    <Identifier>pts/sqlite-2.3.0</Identifier>
+    <Title>SQLite</Title>
+    <AppVersion>3.50.4</AppVersion>
+    <Arguments>4</Arguments>
+    <Description>Threads / Copies: 4</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q</Identifier>
+        <Value>3.259</Value>
+        <RawString>2.311:3.888:3.769:2.946:3.066:2.597:3.417:3.969:3.202:3.369:3.288:3.938:3.167:3.359:2.606</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-lm -lz -O2 -lreadline -lncurses"},"test-run-times":"2.31:3.89:3.77:2.95:3.07:2.60:3.42:3.97:3.20:3.37:3.29:3.94:3.17:3.36:2.61"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+
+<Result>
+    <Identifier>pts/polybench-c-1.2.0</Identifier>
+    <Title>PolyBench-C</Title>
+    <AppVersion>4.2</AppVersion>
+    <Arguments>3mm</Arguments>
+    <Description>Test: 3 Matrix Multiplications</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q - Apple M1</Identifier>
+        <Value>3.302</Value>
+        <RawString>3.293:3.305:3.307</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-O3 -march=native"},"test-run-times":"3.29:3.31:3.31"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+
+ <Result>
+    <Identifier>pts/fhourstones-1.1.2</Identifier>
+    <Title>Fhourstones</Title>
+    <AppVersion>3.1</AppVersion>
+    <Arguments></Arguments>
+    <Description>Complex Connect-4 Solving</Description>
+    <Scale>Kpos / sec</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q - Apple M1</Identifier>
+        <Value>18066.2</Value>
+        <RawString>18067.7:18069.7:18061.1</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-O3"},"test-run-times":"92.92:92.90:92.96"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+
+ <Result>
+    <Identifier>pts/luajit-1.1.0</Identifier>
+    <Title>LuaJIT</Title>
+    <AppVersion>2.1-git</AppVersion>
+    <Arguments>TEST_COMPOSITE</Arguments>
+    <Description>Test: Composite</Description>
+    <Scale>Mflops</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q - Apple M1</Identifier>
+        <Value>1367.96</Value>
+        <RawString>1367.9:1368.44:1367.55</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-lm -ldl -O2 -fomit-frame-pointer -U_FORTIFY_SOURCE -fno-stack-protector"},"test-run-times":"29.17:29.17:29.21"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+
+  <Result>
+    <Identifier>pts/build-php-1.8.0</Identifier>
+    <Title>Timed PHP Compilation</Title>
+    <AppVersion>8.4.9</AppVersion>
+    <Arguments></Arguments>
+    <Description>Time To Compile</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q - Apple M1</Identifier>
+        <Value>202.163</Value>
+        <RawString>149.101:186.474:198.542:198.837:206.957:206.109:208.666:212.925:215.123:214.072:213.008:216.147</RawString>
+        <JSON>{"test-run-times":"149.10:186.47:198.54:198.84:206.96:206.11:208.67:212.92:215.12:214.07:213.01:216.15"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+
+  <Result>
+    <Identifier>pts/encode-flac-1.9.0</Identifier>
+    <Title>FLAC Audio Encoding</Title>
+    <AppVersion>1.5</AppVersion>
+    <Arguments></Arguments>
+    <Description>WAV To FLAC</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q - Apple M1</Identifier>
+        <Value>58.730</Value>
+        <RawString>52.93:57.631:58.383:58.603:58.048:59.098:58.33:59.212:59.275:59.489:59.642:59.859:59.849:60.358:60.246</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CXX","compiler":"g++","compiler-options":"-O3 -fvisibility=hidden -logg -lpthread -lm -pthread"},"test-run-times":"52.93:57.63:58.38:58.60:58.05:59.10:58.33:59.21:59.27:59.49:59.64:59.86:59.85:60.36:60.25"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+
+  <Result>
+    <Identifier>pts/encode-mp3-1.7.4</Identifier>
+    <Title>LAME MP3 Encoding</Title>
+    <AppVersion>3.100</AppVersion>
+    <Arguments></Arguments>
+    <Description>WAV To MP3</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q - Apple M1</Identifier>
+        <Value>5.688</Value>
+        <RawString>5.701:5.684:5.68</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-O3 -ffast-math -funroll-loops -fschedule-insns2 -fbranch-count-reg -fforce-addr -pipe -lncurses -lm"},"test-run-times":"5.70:5.68:5.68"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+
+  <Result>
+    <Identifier>pts/hackbench-1.0.0</Identifier>
+    <Title>Hackbench</Title>
+    <AppVersion></AppVersion>
+    <Arguments>1 process</Arguments>
+    <Description>Count: 1 - Type: Process</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q - Apple M1</Identifier>
+        <Value>5.285</Value>
+        <RawString>5.29:5.304:5.262</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-lpthread"},"test-run-times":"5.30:5.32:5.27"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+
+<Result>
+    <Identifier>pts/stress-ng-1.13.0</Identifier>
+    <Title>Stress-NG</Title>
+    <AppVersion>0.18.09</AppVersion>
+    <Arguments>--cpu -1 --cpu-method all --no-rand-seed</Arguments>
+    <Description>Test: CPU Stress</Description>
+    <Scale>Bogo Ops/s</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q - Apple M1</Identifier>
+        <Value>1540.38</Value>
+        <RawString>2049.97:1686.64:1581.1:1544.16:1452.93:1494.88:1487.32:1470.61:1486.76:1483.93:1486.73:1469.16:1471.13:1469.92:1470.42</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CXX","compiler":"g++","compiler-options":"-O2 -std=gnu99 -lc -lm"},"test-run-times":"30.11:30.12:30.09:30.07:30.07:30.09:30.08:30.07:30.06:30.06:30.10:30.11:30.05:30.10:30.08"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+
+  <Result>
+    <Identifier>pts/hadoop-1.0.0</Identifier>
+    <Title>Apache Hadoop</Title>
+    <AppVersion>3.3.6</AppVersion>
+    <Arguments>-op create -threads 20 -files 100000</Arguments>
+    <Description>Operation: Create - Threads: 20 - Files: 100000</Description>
+    <Scale>Ops per sec</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q - Apple M1</Identifier>
+        <Value>25969</Value>
+        <RawString>24588.148512417:26602.819898909:30534.351145038:21519.259737465:21542.43860405:24485.798237023:24449.877750611:30750.307503075:27723.870252287:27862.914460853:30459.945172099:24606.299212598:24177.949709865:24993.751562109:25239.777889955</RawString>
+        <JSON>{"test-run-times":"40.20:39.25:38.91:40.33:40.26:39.87:39.81:38.84:39.20:39.18:38.89:39.66:39.82:39.72:39.69"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+
+  <Result>
+    <Identifier>pts/phpbench-1.1.6</Identifier>
+    <Title>PHPBench</Title>
+    <AppVersion>0.8.1</AppVersion>
+    <Arguments></Arguments>
+    <Description>PHP Benchmark Suite</Description>
+    <Scale>Score</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q - Apple M1</Identifier>
+        <Value>978173</Value>
+        <RawString>977212:978805:978501</RawString>
+        <JSON>{"test-run-times":"20.49:20.46:20.46"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+
+  <Result>
+    <Identifier>pts/git-1.1.0</Identifier>
+    <Title>Git</Title>
+    <AppVersion></AppVersion>
+    <Arguments></Arguments>
+    <Description>Time To Complete Common Git Commands</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q - Apple M1</Identifier>
+        <Value>44.420</Value>
+        <RawString>44.409:44.435:44.417</RawString>
+        <JSON>{"install-footnote":"git version 2.48.1","test-run-times":"44.41:44.44:44.42"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+
+  <Result>
+    <Identifier>pts/schbench-1.2.0</Identifier>
+    <Title>Schbench</Title>
+    <AppVersion>2023-04-21</AppVersion>
+    <Arguments>-m 1 -F 128</Arguments>
+    <Description>Message Threads: 1 - Cache Footprint: 128 kb - Locking: Yes</Description>
+    <Scale>RPS</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q - Apple M1</Identifier>
+        <Value>2327.49</Value>
+        <RawString>3288.13:2687.7:2424.13:2330.57:2262.3:2249.67:2232.23:2234.03:2211.37:2180:2178.73:2164.37:2164.27:2154:2150.83</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-O2 -lpthread -lm"},"test-run-times":"30.01:30.01:30.01:30.01:30.01:30.01:30.01:30.01:30.01:30.01:30.01:30.01:30.01:30.01:30.01"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+
+  <Result>
+    <Identifier>pts/java-jmh-1.0.1</Identifier>
+    <Title>Java JMH</Title>
+    <AppVersion></AppVersion>
+    <Arguments></Arguments>
+    <Description>Throughput</Description>
+    <Scale>Ops/s</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>Apple M1 - llvmpipe - Apple MacBook Air (M1 2020)</Identifier>
+        <Value>7133660109.738</Value>
+        <RawString>8662805029.341:7471539595.044:6996195081.619:7009501850.223:6948560987.399:6812749262.315:6831183795.434:6794524898.809:6675880487.454</RawString>
+        <JSON>{"test-run-times":"502.94:502.72:502.75:502.79:502.70:502.74:502.67:502.66:502.81"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+
+  <Result>
+    <Identifier>pts/c-ray-2.0.0</Identifier>
+    <Title>C-Ray</Title>
+    <AppVersion>2.0</AppVersion>
+    <Arguments>-s 1920x1080 -r 16</Arguments>
+    <Description>Resolution: 1080p - Rays Per Pixel: 16</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>Apple M1</Identifier>
+        <Value>199.977</Value>
+        <RawString>116.385:177.491:191.779:198.652:202.832:207.469:210.939:214.179:217.047:218.364:221.552:223.033</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-lpthread -lm"},"test-run-times":"116.67:177.65:191.94:198.82:202.98:207.63:211.10:214.34:217.22:218.53:221.70:223.18"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+
+  <Result>
+    <Identifier>pts/openssl-4.0.0</Identifier>
+    <Title>OpenSSL</Title>
+    <AppVersion>4.0</AppVersion>
+    <Arguments>rsa4096</Arguments>
+    <Description>Algorithm: RSA4096</Description>
+    <Scale>verify/s</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>Apple M1</Identifier>
+        <Value>56105.8</Value>
+        <RawString>57421.9:56401.6:56030.4:56173.7:56256.4:55660:55296:55606</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-pthread -O3 -lssl -lcrypto -ldl"},"test-run-times":"309.82:308.05:313.10:314.49:314.86:313.14:309.49:310.68"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+
+ <Result>
+    <Identifier>pts/pybench-1.1.3</Identifier>
+    <Title>PyBench</Title>
+    <AppVersion>2018-02-16</AppVersion>
+    <Arguments></Arguments>
+    <Description>Total For Average Test Times</Description>
+    <Scale>Milliseconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>Apple M1</Identifier>
+        <Value>724</Value>
+        <RawString>713:726:734</RawString>
+        <JSON>{"test-run-times":"17.00:17.18:17.43"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+
+  <Result>
+    <Identifier>pts/nginx-3.1.0</Identifier>
+    <Title>nginx</Title>
+    <AppVersion>1.30</AppVersion>
+    <Arguments>-c 20</Arguments>
+    <Description>Connections: 20</Description>
+    <Scale>Requests Per Second</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>Apple M1</Identifier>
+        <Value>21194.08</Value>
+        <RawString>32804.54:23753.79:21935.6:21300.58:20716.63:20445.63:20130.16:19987.82:19923.19:19574.89:19555.96:19481.44:19510.8:19529.78:19260.39</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-lluajit-5.1 -lm -lssl -lcrypto -lpthread -ldl -std=c99 -O2"},"test-run-times":"90.10:90.13:90.12:90.11:90.11:90.11:90.12:90.11:90.10:90.11:90.12:90.11:90.11:90.12:90.11"}</JSON>
+      </Entry>
+    </Data>
+  </Result>

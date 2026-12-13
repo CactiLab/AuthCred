@@ -1,0 +1,220 @@
+running loop #1
+134.22 26441.63
+-----
+0.065536 11257.10 MB/sec
+-----
+134.22 18615.50
+-----
+0.001024 153581.13
+-----
+AF_UNIX sock stream bandwidth: 21355.22 MB/sec
+-----
+Pipe bandwidth: 12809.90 MB/sec
+
+running loop #2
+134.22 26097.17
+-----
+0.065536 10893.76 MB/sec
+-----
+134.22 18682.87
+-----
+0.001024 150718.13
+-----
+AF_UNIX sock stream bandwidth: 19872.28 MB/sec
+-----
+Pipe bandwidth: 12443.26 MB/sec
+
+running loop #3
+134.22 26142.92
+-----
+0.065536 10934.32 MB/sec
+-----
+134.22 18353.31
+-----
+0.001024 150690.32
+-----
+AF_UNIX sock stream bandwidth: 19706.59 MB/sec
+-----
+Pipe bandwidth: 12056.05 MB/sec
+
+running loop #4
+134.22 26127.65
+-----
+0.065536 8858.88 MB/sec
+-----
+134.22 18441.57
+-----
+0.001024 150698.76
+-----
+AF_UNIX sock stream bandwidth: 19574.07 MB/sec
+-----
+Pipe bandwidth: 11849.40 MB/sec
+
+running loop #5
+134.22 25811.10
+-----
+0.065536 11173.83 MB/sec
+-----
+134.22 18273.35
+-----
+0.001024 150724.37
+-----
+AF_UNIX sock stream bandwidth: 19653.66 MB/sec
+-----
+Pipe bandwidth: 11763.73 MB/sec
+
+running loop #6
+134.22 26420.81
+-----
+0.065536 10775.66 MB/sec
+-----
+134.22 17914.81
+-----
+0.001024 150740.14
+-----
+AF_UNIX sock stream bandwidth: 21182.70 MB/sec
+-----
+Pipe bandwidth: 13195.48 MB/sec
+
+running loop #7
+134.22 26097.17
+-----
+0.065536 10704.02 MB/sec
+-----
+134.22 18226.20
+-----
+0.001024 150718.13
+-----
+AF_UNIX sock stream bandwidth: 20209.06 MB/sec
+-----
+
+running loop #8
+134.22 25663.05
+-----
+0.065536 10369.77 MB/sec
+-----
+134.22 17148.04
+-----
+0.001024 150705.84
+-----
+AF_UNIX sock stream bandwidth: 21022.95 MB/sec
+-----
+Pipe bandwidth: 12888.80 MB/sec
+
+running loop #9
+134.22 25845.89
+-----
+0.065536 9201.94 MB/sec
+-----
+134.22 17331.83
+-----
+0.001024 150711.55
+-----
+AF_UNIX sock stream bandwidth: 19928.32 MB/sec
+-----
+Pipe bandwidth: 12201.05 MB/sec
+
+running loop #10
+134.22 25511.83
+-----
+0.065536 5550.56 MB/sec
+-----
+134.22 17110.88
+-----
+0.001024 150747.50
+-----
+AF_UNIX sock stream bandwidth: 19586.28 MB/sec
+-----
+Pipe bandwidth: 11741.27 MB/sec
+
+running loop #11
+134.22 25855.85
+-----
+0.065536 10474.97 MB/sec
+-----
+134.22 17408.27
+-----
+0.001024 150718.13
+-----
+AF_UNIX sock stream bandwidth: 19650.59 MB/sec
+-----
+Pipe bandwidth: 11728.12 MB/sec
+
+running loop #12
+134.22 25880.78
+-----
+0.065536 5546.39 MB/sec
+-----
+134.22 17387.97
+-----
+0.001024 150690.32
+-----
+AF_UNIX sock stream bandwidth: 18984.89 MB/sec
+-----
+Pipe bandwidth: 11511.17 MB/sec
+
+running loop #13
+134.22 25840.92
+-----
+0.065536 10543.92 MB/sec
+-----
+134.22 17130.53
+-----
+0.001024 150690.32
+-----
+AF_UNIX sock stream bandwidth: 19731.70 MB/sec
+-----
+Pipe bandwidth: 11620.79 MB/sec
+
+running loop #14
+134.22 25895.76
+-----
+0.065536 10405.90 MB/sec
+-----
+134.22 17455.81
+-----
+0.001024 150705.43
+-----
+AF_UNIX sock stream bandwidth: 19311.05 MB/sec
+-----
+Pipe bandwidth: 11289.59 MB/sec
+
+running loop #15
+134.22 25895.76
+-----
+0.065536 8735.56 MB/sec
+-----
+134.22 17287.19
+-----
+0.001024 150664.13
+-----
+AF_UNIX sock stream bandwidth: 18952.47 MB/sec
+-----
+Pipe bandwidth: 11126.06 MB/sec
+
+running loop #16
+134.22 25850.87
+-----
+0.065536 6659.63 MB/sec
+-----
+134.22 16955.25
+-----
+0.001024 150718.13
+-----
+AF_UNIX sock stream bandwidth: 18701.74 MB/sec
+-----
+Pipe bandwidth: 10843.82 MB/sec
+
+running loop #17
+134.22 25865.82
+-----
+0.065536 10507.93 MB/sec
+-----
+134.22 17238.34
+-----
+0.001024 150711.55
+-----
+AF_UNIX sock stream bandwidth: 18980.40 MB/sec
+-----
+Pipe bandwidth: 10833.41 MB/sec
+

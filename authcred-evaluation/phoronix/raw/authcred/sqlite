@@ -1,0 +1,18 @@
+  <Result>
+    <Identifier>pts/sqlite-2.3.0</Identifier>
+    <Title>SQLite</Title>
+    <AppVersion>3.50.4</AppVersion>
+    <Arguments>4</Arguments>
+    <Description>Threads / Copies: 4</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q</Identifier>
+        <Value>3.224</Value>
+        <RawString>3.132:3.422:3.527:2.309:3.088:3.076:3.576:3.118:3.284:3.2:3.418:3.539</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-lm -lz -O2 -lreadline -lncurses"},"test-run-times":"3.13:3.42:3.53:2.31:3.09:3.08:3.58:3.12:3.28:3.20:3.42:3.54"}</JSON>
+      </Entry>
+    </Data>
+  </Result>

@@ -1,0 +1,18 @@
+<Result>
+    <Identifier>pts/polybench-c-1.2.0</Identifier>
+    <Title>PolyBench-C</Title>
+    <AppVersion>4.2</AppVersion>
+    <Arguments>3mm</Arguments>
+    <Description>Test: 3 Matrix Multiplications</Description>
+    <Scale>Seconds</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>APPLE SSD AP0512Q - Apple M1</Identifier>
+        <Value>3.325</Value>
+        <RawString>3.308:3.546:3.285:3.281:3.308:3.314:3.276:3.315:3.307:3.314</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-O3 -march=native"},"test-run-times":"3.31:3.55:3.28:3.28:3.31:3.31:3.28:3.31:3.31:3.31"}</JSON>
+      </Entry>
+    </Data>
+  </Result>

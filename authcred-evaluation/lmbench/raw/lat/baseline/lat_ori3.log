@@ -1,0 +1,1075 @@
+running loop #1
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1429 microseconds
+-----
+Simple stat: 0.3397 microseconds
+-----
+Simple open/close: 0.7303 microseconds
+-----
+Select on 200 fd's: 3.1750 microseconds
+-----
+Signal handler installation: 0.1552 microseconds
+-----
+Signal handler overhead: 0.5737 microseconds
+-----
+AF_UNIX sock stream latency: 12.3573 microseconds
+-----
+Process fork+exit: 118.0000 microseconds
+-----
+Process fork+execve: 127.7174 microseconds
+-----
+Simple getuid: 0.1195 microseconds
+-----
+Simple getgid: 0.1199 microseconds
+-----
+Simple geteuid: 0.1194 microseconds
+-----
+Simple getegid: 0.1200 microseconds
+------
+Simple setuid: 0.2630 microseconds
+-----
+Simple setgid: 0.2458 microseconds
+-----
+Simple setresuid: 0.1302 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1245 microseconds
+-----
+Simple capset: 0.2575 microseconds
+
+running loop #2
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1430 microseconds
+-----
+Simple stat: 0.3445 microseconds
+-----
+Simple open/close: 0.7282 microseconds
+-----
+Select on 200 fd's: 3.1747 microseconds
+-----
+Signal handler installation: 0.1561 microseconds
+-----
+Signal handler overhead: 0.5725 microseconds
+-----
+AF_UNIX sock stream latency: 13.1333 microseconds
+-----
+Process fork+exit: 119.2800 microseconds
+-----
+Process fork+execve: 127.4146 microseconds
+-----
+Simple getuid: 0.1194 microseconds
+-----
+Simple getgid: 0.1199 microseconds
+-----
+Simple geteuid: 0.1195 microseconds
+-----
+Simple getegid: 0.1200 microseconds
+------
+Simple setuid: 0.2560 microseconds
+-----
+Simple setgid: 0.2593 microseconds
+-----
+Simple setresuid: 0.1309 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1245 microseconds
+-----
+Simple capset: 0.2578 microseconds
+
+running loop #3
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1430 microseconds
+-----
+Simple stat: 0.3360 microseconds
+-----
+Simple open/close: 0.7326 microseconds
+-----
+Select on 200 fd's: 3.1742 microseconds
+-----
+Signal handler installation: 0.1552 microseconds
+-----
+Signal handler overhead: 0.5714 microseconds
+-----
+AF_UNIX sock stream latency: 13.2661 microseconds
+-----
+Process fork+exit: 117.9792 microseconds
+-----
+Process fork+execve: 127.7778 microseconds
+-----
+Simple getuid: 0.1194 microseconds
+-----
+Simple getgid: 0.1200 microseconds
+-----
+Simple geteuid: 0.1194 microseconds
+-----
+Simple getegid: 0.1200 microseconds
+------
+Simple setuid: 0.2676 microseconds
+-----
+Simple setgid: 0.2573 microseconds
+-----
+Simple setresuid: 0.1303 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1246 microseconds
+-----
+Simple capset: 0.2511 microseconds
+
+running loop #4
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1429 microseconds
+-----
+Simple stat: 0.3369 microseconds
+-----
+Simple open/close: 0.7347 microseconds
+-----
+Select on 200 fd's: 3.1759 microseconds
+-----
+Signal handler installation: 0.1551 microseconds
+-----
+Signal handler overhead: 0.5741 microseconds
+-----
+AF_UNIX sock stream latency: 11.2579 microseconds
+-----
+Process fork+exit: 120.0682 microseconds
+-----
+Process fork+execve: 127.7391 microseconds
+-----
+Simple getuid: 0.1194 microseconds
+-----
+Simple getgid: 0.1200 microseconds
+-----
+Simple geteuid: 0.1194 microseconds
+-----
+Simple getegid: 0.1200 microseconds
+------
+Simple setuid: 0.2677 microseconds
+-----
+Simple setgid: 0.2511 microseconds
+-----
+Simple setresuid: 0.1303 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1248 microseconds
+-----
+Simple capset: 0.2611 microseconds
+
+running loop #5
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1429 microseconds
+-----
+Simple stat: 0.3363 microseconds
+-----
+Simple open/close: 0.7304 microseconds
+-----
+Select on 200 fd's: 3.1751 microseconds
+-----
+Signal handler installation: 0.1555 microseconds
+-----
+Signal handler overhead: 0.5733 microseconds
+-----
+AF_UNIX sock stream latency: 13.1675 microseconds
+-----
+Process fork+exit: 120.0930 microseconds
+-----
+Process fork+execve: 129.0444 microseconds
+-----
+Simple getuid: 0.1194 microseconds
+-----
+Simple getgid: 0.1200 microseconds
+-----
+Simple geteuid: 0.1194 microseconds
+-----
+Simple getegid: 0.1200 microseconds
+------
+Simple setuid: 0.2619 microseconds
+-----
+Simple setgid: 0.2583 microseconds
+-----
+Simple setresuid: 0.1302 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1247 microseconds
+-----
+Simple capset: 0.2575 microseconds
+
+running loop #6
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1431 microseconds
+-----
+Simple stat: 0.3427 microseconds
+-----
+Simple open/close: 0.7326 microseconds
+-----
+Select on 200 fd's: 3.1746 microseconds
+-----
+Signal handler installation: 0.1552 microseconds
+-----
+Signal handler overhead: 0.5713 microseconds
+-----
+AF_UNIX sock stream latency: 13.2284 microseconds
+-----
+Process fork+exit: 120.1395 microseconds
+-----
+Process fork+execve: 129.0000 microseconds
+-----
+Simple getuid: 0.1195 microseconds
+-----
+Simple getgid: 0.1199 microseconds
+-----
+Simple geteuid: 0.1194 microseconds
+-----
+Simple getegid: 0.1199 microseconds
+------
+Simple setuid: 0.2503 microseconds
+-----
+Simple setgid: 0.2566 microseconds
+-----
+Simple setresuid: 0.1303 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1244 microseconds
+-----
+Simple capset: 0.2566 microseconds
+
+running loop #7
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1429 microseconds
+-----
+Simple stat: 0.3443 microseconds
+-----
+Simple open/close: 0.7281 microseconds
+-----
+Select on 200 fd's: 3.1747 microseconds
+-----
+Signal handler installation: 0.1557 microseconds
+-----
+Signal handler overhead: 0.5730 microseconds
+-----
+AF_UNIX sock stream latency: 13.2387 microseconds
+-----
+Process fork+exit: 119.5581 microseconds
+-----
+Process fork+execve: 130.8696 microseconds
+-----
+Simple getuid: 0.1194 microseconds
+-----
+Simple getgid: 0.1200 microseconds
+-----
+Simple geteuid: 0.1194 microseconds
+-----
+Simple getegid: 0.1199 microseconds
+------
+Simple setuid: 0.2611 microseconds
+-----
+Simple setgid: 0.2611 microseconds
+-----
+Simple setresuid: 0.1303 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1247 microseconds
+-----
+Simple capset: 0.2601 microseconds
+
+running loop #8
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1429 microseconds
+-----
+Simple stat: 0.3340 microseconds
+-----
+Simple open/close: 0.7417 microseconds
+-----
+Select on 200 fd's: 3.1747 microseconds
+-----
+Signal handler installation: 0.1552 microseconds
+-----
+Signal handler overhead: 0.5724 microseconds
+-----
+AF_UNIX sock stream latency: 13.0955 microseconds
+-----
+Process fork+exit: 117.7500 microseconds
+-----
+Process fork+execve: 130.4750 microseconds
+-----
+Simple getuid: 0.1195 microseconds
+-----
+Simple getgid: 0.1199 microseconds
+-----
+Simple geteuid: 0.1195 microseconds
+-----
+Simple getegid: 0.1199 microseconds
+------
+Simple setuid: 0.2642 microseconds
+-----
+Simple setgid: 0.2643 microseconds
+-----
+Simple setresuid: 0.1303 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1246 microseconds
+-----
+Simple capset: 0.2599 microseconds
+
+running loop #9
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1431 microseconds
+-----
+Simple stat: 0.3345 microseconds
+-----
+Simple open/close: 0.7400 microseconds
+-----
+Select on 200 fd's: 3.1747 microseconds
+-----
+Signal handler installation: 0.1553 microseconds
+-----
+Signal handler overhead: 0.5731 microseconds
+-----
+AF_UNIX sock stream latency: 13.2206 microseconds
+-----
+Process fork+exit: 119.3913 microseconds
+-----
+Process fork+execve: 131.5854 microseconds
+-----
+Simple getuid: 0.1194 microseconds
+-----
+Simple getgid: 0.1201 microseconds
+-----
+Simple geteuid: 0.1194 microseconds
+-----
+Simple getegid: 0.1200 microseconds
+------
+Simple setuid: 0.2610 microseconds
+-----
+Simple setgid: 0.2566 microseconds
+-----
+Simple setresuid: 0.1301 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1248 microseconds
+-----
+Simple capset: 0.2604 microseconds
+
+running loop #10
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1452 microseconds
+-----
+Simple write: 0.1429 microseconds
+-----
+Simple stat: 0.3386 microseconds
+-----
+Simple open/close: 0.7564 microseconds
+-----
+Select on 200 fd's: 3.1753 microseconds
+-----
+Signal handler installation: 0.1552 microseconds
+-----
+Signal handler overhead: 0.5733 microseconds
+-----
+AF_UNIX sock stream latency: 13.2300 microseconds
+-----
+Process fork+exit: 118.4186 microseconds
+-----
+Process fork+execve: 128.8500 microseconds
+-----
+Simple getuid: 0.1194 microseconds
+-----
+Simple getgid: 0.1200 microseconds
+-----
+Simple geteuid: 0.1195 microseconds
+-----
+Simple getegid: 0.1200 microseconds
+------
+Simple setuid: 0.2600 microseconds
+-----
+Simple setgid: 0.2541 microseconds
+-----
+Simple setresuid: 0.1303 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1248 microseconds
+-----
+Simple capset: 0.2538 microseconds
+
+running loop #11
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1429 microseconds
+-----
+Simple stat: 0.3357 microseconds
+-----
+Simple open/close: 0.7325 microseconds
+-----
+Select on 200 fd's: 3.1747 microseconds
+-----
+Signal handler installation: 0.1555 microseconds
+-----
+Signal handler overhead: 0.5721 microseconds
+-----
+AF_UNIX sock stream latency: 13.1918 microseconds
+-----
+Process fork+exit: 119.8478 microseconds
+-----
+Process fork+execve: 128.1667 microseconds
+-----
+Simple getuid: 0.1194 microseconds
+-----
+Simple getgid: 0.1200 microseconds
+-----
+Simple geteuid: 0.1194 microseconds
+-----
+Simple getegid: 0.1201 microseconds
+------
+Simple setuid: 0.2990 microseconds
+-----
+Simple setgid: 0.2606 microseconds
+-----
+Simple setresuid: 0.1295 microseconds
+-----
+Simple setresgid: 0.1297 microseconds
+-----
+Simple capget: 0.1246 microseconds
+-----
+Simple capset: 0.2599 microseconds
+
+running loop #12
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1429 microseconds
+-----
+Simple stat: 0.3363 microseconds
+-----
+Simple open/close: 0.7509 microseconds
+-----
+Select on 200 fd's: 3.1740 microseconds
+-----
+Signal handler installation: 0.1552 microseconds
+-----
+Signal handler overhead: 0.5856 microseconds
+-----
+AF_UNIX sock stream latency: 16.7362 microseconds
+-----
+Process fork+exit: 119.5111 microseconds
+-----
+Process fork+execve: 129.5250 microseconds
+-----
+Simple getuid: 0.1194 microseconds
+-----
+Simple getgid: 0.1199 microseconds
+-----
+Simple geteuid: 0.1194 microseconds
+-----
+Simple getegid: 0.1200 microseconds
+------
+Simple setuid: 0.2620 microseconds
+-----
+Simple setgid: 0.2557 microseconds
+-----
+Simple setresuid: 0.1303 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1247 microseconds
+-----
+Simple capset: 0.2531 microseconds
+
+running loop #13
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1430 microseconds
+-----
+Simple stat: 0.3417 microseconds
+-----
+Simple open/close: 0.7432 microseconds
+-----
+Select on 200 fd's: 3.1742 microseconds
+-----
+Signal handler installation: 0.1557 microseconds
+-----
+Signal handler overhead: 0.5738 microseconds
+-----
+AF_UNIX sock stream latency: 23.2513 microseconds
+-----
+Process fork+exit: 118.4667 microseconds
+-----
+Process fork+execve: 128.8571 microseconds
+-----
+Simple getuid: 0.1194 microseconds
+-----
+Simple getgid: 0.1200 microseconds
+-----
+Simple geteuid: 0.1195 microseconds
+-----
+Simple getegid: 0.1199 microseconds
+------
+Simple setuid: 0.2621 microseconds
+-----
+Simple setgid: 0.2576 microseconds
+-----
+Simple setresuid: 0.1296 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1246 microseconds
+-----
+Simple capset: 0.2579 microseconds
+
+running loop #14
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1430 microseconds
+-----
+Simple stat: 0.3359 microseconds
+-----
+Simple open/close: 0.7336 microseconds
+-----
+Select on 200 fd's: 3.1741 microseconds
+-----
+Signal handler installation: 0.1614 microseconds
+-----
+Signal handler overhead: 0.5731 microseconds
+-----
+AF_UNIX sock stream latency: 13.1158 microseconds
+-----
+Process fork+exit: 118.7209 microseconds
+-----
+Process fork+execve: 128.5349 microseconds
+-----
+Simple getuid: 0.1194 microseconds
+-----
+Simple getgid: 0.1200 microseconds
+-----
+Simple geteuid: 0.1195 microseconds
+-----
+Simple getegid: 0.1201 microseconds
+------
+Simple setuid: 0.2736 microseconds
+-----
+Simple setgid: 0.2692 microseconds
+-----
+Simple setresuid: 0.1303 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1246 microseconds
+-----
+Simple capset: 0.2597 microseconds
+
+running loop #15
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1430 microseconds
+-----
+Simple stat: 0.3373 microseconds
+-----
+Simple open/close: 0.7480 microseconds
+-----
+Select on 200 fd's: 3.1762 microseconds
+-----
+Signal handler installation: 0.1558 microseconds
+-----
+Signal handler overhead: 0.5921 microseconds
+-----
+AF_UNIX sock stream latency: 13.1045 microseconds
+-----
+Process fork+exit: 117.8750 microseconds
+-----
+Process fork+execve: 128.3902 microseconds
+-----
+Simple getuid: 0.1195 microseconds
+-----
+Simple getgid: 0.1200 microseconds
+-----
+Simple geteuid: 0.1194 microseconds
+-----
+Simple getegid: 0.1199 microseconds
+------
+Simple setuid: 0.2580 microseconds
+-----
+Simple setgid: 0.2595 microseconds
+-----
+Simple setresuid: 0.1301 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1246 microseconds
+-----
+Simple capset: 0.2611 microseconds
+
+running loop #16
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1429 microseconds
+-----
+Simple stat: 0.3358 microseconds
+-----
+Simple open/close: 0.7556 microseconds
+-----
+Select on 200 fd's: 3.1740 microseconds
+-----
+Signal handler installation: 0.1551 microseconds
+-----
+Signal handler overhead: 0.5727 microseconds
+-----
+AF_UNIX sock stream latency: 13.2081 microseconds
+-----
+Process fork+exit: 119.4186 microseconds
+-----
+Process fork+execve: 130.5000 microseconds
+-----
+Simple getuid: 0.1194 microseconds
+-----
+Simple getgid: 0.1200 microseconds
+-----
+Simple geteuid: 0.1194 microseconds
+-----
+Simple getegid: 0.1200 microseconds
+------
+Simple setuid: 0.2635 microseconds
+-----
+Simple setgid: 0.2585 microseconds
+-----
+Simple setresuid: 0.1303 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1245 microseconds
+-----
+Simple capset: 0.2588 microseconds
+
+running loop #17
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1430 microseconds
+-----
+Simple stat: 0.3358 microseconds
+-----
+Simple open/close: 0.7279 microseconds
+-----
+Select on 200 fd's: 3.1741 microseconds
+-----
+Signal handler installation: 0.1555 microseconds
+-----
+Signal handler overhead: 0.5869 microseconds
+-----
+AF_UNIX sock stream latency: 13.1701 microseconds
+-----
+Process fork+exit: 118.7556 microseconds
+-----
+Process fork+execve: 130.2750 microseconds
+-----
+Simple getuid: 0.1194 microseconds
+-----
+Simple getgid: 0.1200 microseconds
+-----
+Simple geteuid: 0.1194 microseconds
+-----
+Simple getegid: 0.1200 microseconds
+------
+Simple setuid: 0.2589 microseconds
+-----
+Simple setgid: 0.2645 microseconds
+-----
+Simple setresuid: 0.1297 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1246 microseconds
+-----
+Simple capset: 0.2605 microseconds
+
+running loop #18
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1450 microseconds
+-----
+Simple write: 0.1430 microseconds
+-----
+Simple stat: 0.3371 microseconds
+-----
+Simple open/close: 0.7465 microseconds
+-----
+Select on 200 fd's: 3.1747 microseconds
+-----
+Signal handler installation: 0.1553 microseconds
+-----
+Signal handler overhead: 0.5733 microseconds
+-----
+AF_UNIX sock stream latency: 13.1824 microseconds
+-----
+Process fork+exit: 119.4318 microseconds
+-----
+Process fork+execve: 129.1860 microseconds
+-----
+Simple getuid: 0.1195 microseconds
+-----
+Simple getgid: 0.1200 microseconds
+-----
+Simple geteuid: 0.1194 microseconds
+-----
+Simple getegid: 0.1200 microseconds
+------
+Simple setuid: 0.2597 microseconds
+-----
+Simple setgid: 0.2515 microseconds
+-----
+Simple setresuid: 0.1302 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1245 microseconds
+-----
+Simple capset: 0.2598 microseconds
+
+running loop #19
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1429 microseconds
+-----
+Simple stat: 0.3464 microseconds
+-----
+Simple open/close: 0.7489 microseconds
+-----
+Select on 200 fd's: 3.1750 microseconds
+-----
+Signal handler installation: 0.1552 microseconds
+-----
+Signal handler overhead: 0.5725 microseconds
+-----
+AF_UNIX sock stream latency: 13.2634 microseconds
+-----
+Process fork+exit: 118.0435 microseconds
+-----
+Process fork+execve: 128.5952 microseconds
+-----
+Simple getuid: 0.1195 microseconds
+-----
+Simple getgid: 0.1200 microseconds
+-----
+Simple geteuid: 0.1194 microseconds
+-----
+Simple getegid: 0.1201 microseconds
+------
+Simple setuid: 0.2639 microseconds
+-----
+Simple setgid: 0.2767 microseconds
+-----
+Simple setresuid: 0.1303 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1246 microseconds
+-----
+Simple capset: 0.2566 microseconds
+
+running loop #20
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1430 microseconds
+-----
+Simple stat: 0.3373 microseconds
+-----
+Simple open/close: 0.7360 microseconds
+-----
+Select on 200 fd's: 3.1750 microseconds
+-----
+Signal handler installation: 0.1552 microseconds
+-----
+Signal handler overhead: 0.5866 microseconds
+-----
+AF_UNIX sock stream latency: 11.3755 microseconds
+-----
+Process fork+exit: 118.8913 microseconds
+-----
+Process fork+execve: 128.3750 microseconds
+-----
+Simple getuid: 0.1194 microseconds
+-----
+Simple getgid: 0.1199 microseconds
+-----
+Simple geteuid: 0.1194 microseconds
+-----
+Simple getegid: 0.1200 microseconds
+------
+Simple setuid: 0.2616 microseconds
+-----
+Simple setgid: 0.2578 microseconds
+-----
+Simple setresuid: 0.1302 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1245 microseconds
+-----
+Simple capset: 0.2580 microseconds
+
+running loop #21
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1428 microseconds
+-----
+Simple stat: 0.3361 microseconds
+-----
+Simple open/close: 0.7337 microseconds
+-----
+Select on 200 fd's: 3.1748 microseconds
+-----
+Signal handler installation: 0.1638 microseconds
+-----
+Signal handler overhead: 0.5731 microseconds
+-----
+AF_UNIX sock stream latency: 13.1663 microseconds
+-----
+Process fork+exit: 119.5556 microseconds
+-----
+Process fork+execve: 130.0488 microseconds
+-----
+Simple getuid: 0.1194 microseconds
+-----
+Simple getgid: 0.1200 microseconds
+-----
+Simple geteuid: 0.1194 microseconds
+-----
+Simple getegid: 0.1200 microseconds
+------
+Simple setuid: 0.2627 microseconds
+-----
+Simple setgid: 0.2582 microseconds
+-----
+Simple setresuid: 0.1302 microseconds
+-----
+Simple setresgid: 0.1295 microseconds
+-----
+Simple capget: 0.1246 microseconds
+-----
+Simple capset: 0.2659 microseconds
+
+running loop #22
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1429 microseconds
+-----
+Simple stat: 0.3371 microseconds
+-----
+Simple open/close: 0.7276 microseconds
+-----
+Select on 200 fd's: 3.1759 microseconds
+-----
+Signal handler installation: 0.1572 microseconds
+-----
+Signal handler overhead: 0.5856 microseconds
+-----
+AF_UNIX sock stream latency: 13.3310 microseconds
+-----
+Process fork+exit: 118.8696 microseconds
+-----
+Process fork+execve: 130.4048 microseconds
+-----
+Simple getuid: 0.1195 microseconds
+-----
+Simple getgid: 0.1201 microseconds
+-----
+Simple geteuid: 0.1194 microseconds
+-----
+Simple getegid: 0.1200 microseconds
+------
+Simple setuid: 0.2680 microseconds
+-----
+Simple setgid: 0.2587 microseconds
+-----
+Simple setresuid: 0.1302 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1248 microseconds
+-----
+Simple capset: 0.2593 microseconds
+
+running loop #23
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1430 microseconds
+-----
+Simple stat: 0.3358 microseconds
+-----
+Simple open/close: 0.7381 microseconds
+-----
+Select on 200 fd's: 3.1747 microseconds
+-----
+Signal handler installation: 0.1558 microseconds
+-----
+Signal handler overhead: 0.5866 microseconds
+-----
+AF_UNIX sock stream latency: 13.2611 microseconds
+-----
+Process fork+exit: 118.6977 microseconds
+-----
+Process fork+execve: 128.5000 microseconds
+-----
+Simple getuid: 0.1194 microseconds
+-----
+Simple getgid: 0.1200 microseconds
+-----
+Simple geteuid: 0.1194 microseconds
+-----
+Simple getegid: 0.1199 microseconds
+------
+Simple setuid: 0.2616 microseconds
+-----
+Simple setgid: 0.2582 microseconds
+-----
+Simple setresuid: 0.1303 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1245 microseconds
+-----
+Simple capset: 0.2686 microseconds
+
+running loop #24
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1430 microseconds
+-----
+Simple stat: 0.3361 microseconds
+-----
+Simple open/close: 0.7312 microseconds
+-----
+Select on 200 fd's: 3.1755 microseconds
+-----
+Signal handler installation: 0.1552 microseconds
+-----
+Signal handler overhead: 0.5870 microseconds
+-----
+AF_UNIX sock stream latency: 13.2084 microseconds
+-----
+Process fork+exit: 118.7021 microseconds
+-----
+Process fork+execve: 127.5000 microseconds
+-----
+Simple getuid: 0.1194 microseconds
+-----
+Simple getgid: 0.1200 microseconds
+-----
+Simple geteuid: 0.1194 microseconds
+-----
+Simple getegid: 0.1200 microseconds
+------
+Simple setuid: 0.2940 microseconds
+-----
+Simple setgid: 0.2591 microseconds
+-----
+Simple setresuid: 0.1303 microseconds
+-----
+Simple setresgid: 0.1297 microseconds
+-----
+Simple capget: 0.1248 microseconds
+-----
+Simple capset: 0.2541 microseconds
+
+running loop #25
+Simple syscall: 0.1210 microseconds
+-----
+Simple read: 0.1451 microseconds
+-----
+Simple write: 0.1429 microseconds
+-----
+Simple stat: 0.3425 microseconds
+-----
+Simple open/close: 0.7332 microseconds
+-----
+Select on 200 fd's: 3.1741 microseconds
+-----
+Signal handler installation: 0.1553 microseconds
+-----
+Signal handler overhead: 0.5851 microseconds
+-----
+AF_UNIX sock stream latency: 13.2416 microseconds
+-----
+Process fork+exit: 119.4783 microseconds
+-----
+Process fork+execve: 130.2683 microseconds
+-----
+Simple getuid: 0.1194 microseconds
+-----
+Simple getgid: 0.1200 microseconds
+-----
+Simple geteuid: 0.1194 microseconds
+-----
+Simple getegid: 0.1200 microseconds
+------
+Simple setuid: 0.2637 microseconds
+-----
+Simple setgid: 0.2591 microseconds
+-----
+Simple setresuid: 0.1303 microseconds
+-----
+Simple setresgid: 0.1296 microseconds
+-----
+Simple capget: 0.1246 microseconds
+-----
+Simple capset: 0.2571 microseconds
+

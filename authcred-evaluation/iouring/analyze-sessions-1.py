@@ -9,8 +9,8 @@ import statistics
 from pathlib import Path
 from typing import Any
 
-ROOT = Path.home() / "authcred-io-eval"
-RESULTS = ROOT / "results"
+ROOT = "you path"
+RESULTS = ROOT / "results" # change it to your path
 
 KERNELS = ("baseline", "authcred")
 CASES = ("qd1-async", "qd32-async", "qd32-normal")

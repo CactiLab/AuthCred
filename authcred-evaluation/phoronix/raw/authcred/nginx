@@ -1,0 +1,18 @@
+  <Result>
+    <Identifier>pts/nginx-3.1.0</Identifier>
+    <Title>nginx</Title>
+    <AppVersion>1.30</AppVersion>
+    <Arguments>-c 20</Arguments>
+    <Description>Connections: 20</Description>
+    <Scale>Requests Per Second</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>2026-08-13 14:05</Identifier>
+        <Value>22177.24</Value>
+        <RawString>34963.37:25389.49:23278.44:22527.25:21766.44:21371.93:20951.33:20802.16:20658.98:20442.04:20298.96:20118.83:20094.34:20087.2:19907.81</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-lluajit-5.1 -lm -lssl -lcrypto -lpthread -ldl -std=c99 -O2"},"test-run-times":"90.10:90.10:90.09:90.11:90.11:90.11:90.11:90.11:90.12:90.11:90.11:90.10:90.11:90.07:90.06"}</JSON>
+      </Entry>
+    </Data>
+  </Result>

@@ -1,0 +1,19 @@
+  <Result>
+    <Identifier>pts/pgbench-1.17.0</Identifier>
+    <Title>PostgreSQL</Title>
+    <AppVersion>18.1</AppVersion>
+    <Arguments>-s 1 -c 1</Arguments>
+    <Description>Scaling Factor: 1 - Clients: 1 - Mode: Read Write</Description>
+    <Scale>TPS</Scale>
+    <Proportion>HIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>Apple M1 - llvmpipe - Apple MacBook Air (M1 2020)</Identifier>
+        <Value>3420</Value>
+        <RawString>3478.312624:3209.482848:3475.623974:3343.37218:3349.575137:3536.948336:3402.769733:3603.260748:3366.410744:3270.239743:3450.422193:3559.01133</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-fno-strict-aliasing -fwrapv -O2 -lpq -lpgcommon -lpgport -lm"},"test-run-times":"130.38:130.38:130.37:130.38:130.38:130.37:130.37:130.35:130.38:130.37:130.37:130.34"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
+

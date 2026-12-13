@@ -1,0 +1,4200 @@
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.332 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3012.39 [#/sec] (mean)
+Time per request:       3.320 [ms] (mean)
+Time per request:       0.332 [ms] (mean, across all concurrent requests)
+Transfer rate:          3013178.44 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   3.0      2      21
+Waiting:        0    1   2.1      0      15
+Total:          0    3   3.0      2      21
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      4
+  80%      5
+  90%      6
+  95%      8
+  98%     15
+  99%     17
+ 100%     21 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.332 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3015.41 [#/sec] (mean)
+Time per request:       3.316 [ms] (mean)
+Time per request:       0.332 [ms] (mean, across all concurrent requests)
+Transfer rate:          3016194.98 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       2
+Processing:     0    3   2.8      2      18
+Waiting:        0    1   1.9      0      15
+Total:          0    3   2.8      2      18
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      5
+  80%      5
+  90%      7
+  95%      9
+  98%     12
+  99%     14
+ 100%     18 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.341 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2930.55 [#/sec] (mean)
+Time per request:       3.412 [ms] (mean)
+Time per request:       0.341 [ms] (mean, across all concurrent requests)
+Transfer rate:          2931313.04 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       2
+Processing:     0    3   3.5      2      31
+Waiting:        0    1   1.6      0      14
+Total:          0    3   3.5      2      31
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      5
+  80%      5
+  90%      7
+  95%     11
+  98%     15
+  99%     17
+ 100%     31 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.337 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2966.18 [#/sec] (mean)
+Time per request:       3.371 [ms] (mean)
+Time per request:       0.337 [ms] (mean, across all concurrent requests)
+Transfer rate:          2966953.03 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       4
+Processing:     0    3   3.3      2      25
+Waiting:        0    1   1.9      0      18
+Total:          0    3   3.3      2      25
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      5
+  80%      5
+  90%      7
+  95%      8
+  98%     14
+  99%     21
+ 100%     25 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.392 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2551.81 [#/sec] (mean)
+Time per request:       3.919 [ms] (mean)
+Time per request:       0.392 [ms] (mean, across all concurrent requests)
+Transfer rate:          2552473.45 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    4   3.7      2      34
+Waiting:        0    2   2.4      1      14
+Total:          0    4   3.7      3      34
+
+Percentage of the requests served within a certain time (ms)
+  50%      3
+  66%      4
+  75%      5
+  80%      6
+  90%      9
+  95%     11
+  98%     14
+  99%     17
+ 100%     34 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.351 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2851.51 [#/sec] (mean)
+Time per request:       3.507 [ms] (mean)
+Time per request:       0.351 [ms] (mean, across all concurrent requests)
+Transfer rate:          2852248.53 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       1
+Processing:     0    3   3.3      2      27
+Waiting:        0    1   1.9      0      10
+Total:          0    3   3.3      2      27
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      5
+  80%      5
+  90%      7
+  95%     10
+  98%     14
+  99%     18
+ 100%     27 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.299 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3346.73 [#/sec] (mean)
+Time per request:       2.988 [ms] (mean)
+Time per request:       0.299 [ms] (mean, across all concurrent requests)
+Transfer rate:          3347604.05 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       2
+Processing:     0    3   2.9      2      26
+Waiting:        0    1   1.7      0      11
+Total:          0    3   2.9      2      26
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      4
+  80%      5
+  90%      6
+  95%      9
+  98%     12
+  99%     14
+ 100%     26 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.299 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3340.11 [#/sec] (mean)
+Time per request:       2.994 [ms] (mean)
+Time per request:       0.299 [ms] (mean, across all concurrent requests)
+Transfer rate:          3340984.67 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    3   3.1      2      21
+Waiting:        0    1   1.7      0      13
+Total:          0    3   3.1      2      21
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      4
+  80%      4
+  90%      6
+  95%      9
+  98%     14
+  99%     16
+ 100%     21 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.304 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3286.97 [#/sec] (mean)
+Time per request:       3.042 [ms] (mean)
+Time per request:       0.304 [ms] (mean, across all concurrent requests)
+Transfer rate:          3287822.26 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   2.6      2      26
+Waiting:        0    1   1.2      0       8
+Total:          0    3   2.6      2      26
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      4
+  80%      4
+  90%      6
+  95%      8
+  98%     10
+  99%     14
+ 100%     26 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.304 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3285.01 [#/sec] (mean)
+Time per request:       3.044 [ms] (mean)
+Time per request:       0.304 [ms] (mean, across all concurrent requests)
+Transfer rate:          3285867.37 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       4
+Processing:     0    3   3.0      2      25
+Waiting:        0    1   2.1      0      15
+Total:          0    3   3.0      2      25
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      4
+  80%      5
+  90%      6
+  95%      9
+  98%     13
+  99%     15
+ 100%     25 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.273 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3666.94 [#/sec] (mean)
+Time per request:       2.727 [ms] (mean)
+Time per request:       0.273 [ms] (mean, across all concurrent requests)
+Transfer rate:          3667895.37 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    3   3.1      2      24
+Waiting:        0    1   1.7      0      13
+Total:          0    3   3.1      2      24
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      3
+  90%      5
+  95%     10
+  98%     14
+  99%     19
+ 100%     24 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.308 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3241.67 [#/sec] (mean)
+Time per request:       3.085 [ms] (mean)
+Time per request:       0.308 [ms] (mean, across all concurrent requests)
+Transfer rate:          3242514.96 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   2.9      2      22
+Waiting:        0    1   1.9      0      14
+Total:          0    3   2.9      2      22
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      4
+  80%      5
+  90%      6
+  95%      9
+  98%     13
+  99%     16
+ 100%     22 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.313 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3189.86 [#/sec] (mean)
+Time per request:       3.135 [ms] (mean)
+Time per request:       0.313 [ms] (mean, across all concurrent requests)
+Transfer rate:          3190695.62 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   3.4      2      18
+Waiting:        0    1   2.0      0      14
+Total:          0    3   3.4      2      18
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      3
+  80%      5
+  90%      7
+  95%     12
+  98%     14
+  99%     17
+ 100%     18 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.341 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2935.56 [#/sec] (mean)
+Time per request:       3.407 [ms] (mean)
+Time per request:       0.341 [ms] (mean, across all concurrent requests)
+Transfer rate:          2936329.79 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   3.2      2      28
+Waiting:        0    1   2.1      0      15
+Total:          0    3   3.2      2      28
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      5
+  80%      5
+  90%      7
+  95%      9
+  98%     13
+  99%     15
+ 100%     28 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.295 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3387.30 [#/sec] (mean)
+Time per request:       2.952 [ms] (mean)
+Time per request:       0.295 [ms] (mean, across all concurrent requests)
+Transfer rate:          3388187.60 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   2.8      2      18
+Waiting:        0    1   1.7      0      10
+Total:          0    3   2.8      2      18
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      4
+  80%      5
+  90%      7
+  95%      9
+  98%     11
+  99%     13
+ 100%     18 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.307 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3252.03 [#/sec] (mean)
+Time per request:       3.075 [ms] (mean)
+Time per request:       0.307 [ms] (mean, across all concurrent requests)
+Transfer rate:          3252880.46 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       4
+Processing:     0    3   2.2      2      17
+Waiting:        0    1   1.6      0       9
+Total:          0    3   2.2      2      17
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      4
+  80%      5
+  90%      6
+  95%      8
+  98%      9
+  99%     11
+ 100%     17 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.295 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3391.32 [#/sec] (mean)
+Time per request:       2.949 [ms] (mean)
+Time per request:       0.295 [ms] (mean, across all concurrent requests)
+Transfer rate:          3392209.25 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   2.8      2      21
+Waiting:        0    1   1.4      0       9
+Total:          0    3   2.8      2      21
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      4
+  80%      5
+  90%      7
+  95%      9
+  98%     13
+  99%     14
+ 100%     21 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.389 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2571.67 [#/sec] (mean)
+Time per request:       3.889 [ms] (mean)
+Time per request:       0.389 [ms] (mean, across all concurrent requests)
+Transfer rate:          2572336.44 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.3      0       3
+Processing:     0    4   3.9      2      38
+Waiting:        0    1   1.8      0      11
+Total:          0    4   4.0      2      38
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      5
+  80%      5
+  90%      9
+  95%     12
+  98%     15
+  99%     18
+ 100%     38 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.296 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3382.73 [#/sec] (mean)
+Time per request:       2.956 [ms] (mean)
+Time per request:       0.296 [ms] (mean, across all concurrent requests)
+Transfer rate:          3383614.52 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   2.7      2      25
+Waiting:        0    1   1.8      0      14
+Total:          0    3   2.7      2      25
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      4
+  80%      5
+  90%      6
+  95%      7
+  98%     11
+  99%     13
+ 100%     25 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.318 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3140.49 [#/sec] (mean)
+Time per request:       3.184 [ms] (mean)
+Time per request:       0.318 [ms] (mean, across all concurrent requests)
+Transfer rate:          3141305.38 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   3.1      2      30
+Waiting:        0    1   1.7      0      13
+Total:          0    3   3.1      2      30
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      4
+  80%      5
+  90%      7
+  95%      9
+  98%     12
+  99%     16
+ 100%     30 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.308 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3248.44 [#/sec] (mean)
+Time per request:       3.078 [ms] (mean)
+Time per request:       0.308 [ms] (mean, across all concurrent requests)
+Transfer rate:          3249287.75 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   4.0      2      32
+Waiting:        0    1   2.1      0      13
+Total:          0    3   4.0      2      32
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      3
+  80%      4
+  90%      7
+  95%     11
+  98%     15
+  99%     23
+ 100%     32 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.302 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3309.58 [#/sec] (mean)
+Time per request:       3.022 [ms] (mean)
+Time per request:       0.302 [ms] (mean, across all concurrent requests)
+Transfer rate:          3310444.52 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    3   3.2      2      28
+Waiting:        0    1   1.9      0      13
+Total:          0    3   3.2      2      28
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      4
+  80%      5
+  90%      6
+  95%     10
+  98%     14
+  99%     16
+ 100%     28 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.386 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2591.45 [#/sec] (mean)
+Time per request:       3.859 [ms] (mean)
+Time per request:       0.386 [ms] (mean, across all concurrent requests)
+Transfer rate:          2592121.34 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       4
+Processing:     0    4   3.9      2      25
+Waiting:        0    1   2.0      0      19
+Total:          0    4   3.9      2      25
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      5
+  80%      5
+  90%      8
+  95%     12
+  98%     18
+  99%     22
+ 100%     25 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.329 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3036.40 [#/sec] (mean)
+Time per request:       3.293 [ms] (mean)
+Time per request:       0.329 [ms] (mean, across all concurrent requests)
+Transfer rate:          3037195.16 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   2.6      2      22
+Waiting:        0    1   2.0      0      18
+Total:          0    3   2.6      2      22
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      5
+  80%      5
+  90%      6
+  95%      7
+  98%     10
+  99%     13
+ 100%     22 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.377 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2655.24 [#/sec] (mean)
+Time per request:       3.766 [ms] (mean)
+Time per request:       0.377 [ms] (mean, across all concurrent requests)
+Transfer rate:          2655930.85 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    4   4.0      2      32
+Waiting:        0    2   2.4      0      21
+Total:          0    4   4.0      2      32
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      5
+  80%      5
+  90%      9
+  95%     12
+  98%     16
+  99%     20
+ 100%     32 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.299 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3347.55 [#/sec] (mean)
+Time per request:       2.987 [ms] (mean)
+Time per request:       0.299 [ms] (mean, across all concurrent requests)
+Transfer rate:          3348422.11 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   3.0      2      23
+Waiting:        0    1   1.9      0      13
+Total:          0    3   3.0      2      23
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      4
+  80%      5
+  90%      7
+  95%     10
+  98%     12
+  99%     15
+ 100%     23 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.329 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3040.46 [#/sec] (mean)
+Time per request:       3.289 [ms] (mean)
+Time per request:       0.329 [ms] (mean, across all concurrent requests)
+Transfer rate:          3041249.09 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.3      0       4
+Processing:     0    3   2.5      2      20
+Waiting:        0    1   1.7      0      12
+Total:          0    3   2.6      2      20
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      5
+  80%      5
+  90%      6
+  95%      8
+  98%     10
+  99%     12
+ 100%     20 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.289 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3461.53 [#/sec] (mean)
+Time per request:       2.889 [ms] (mean)
+Time per request:       0.289 [ms] (mean, across all concurrent requests)
+Transfer rate:          3462427.71 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    3   2.9      2      21
+Waiting:        0    1   1.7      0      14
+Total:          0    3   2.9      2      21
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      3
+  80%      4
+  90%      7
+  95%      9
+  98%     12
+  99%     15
+ 100%     21 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.326 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3068.62 [#/sec] (mean)
+Time per request:       3.259 [ms] (mean)
+Time per request:       0.326 [ms] (mean, across all concurrent requests)
+Transfer rate:          3069423.75 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    3   3.7      2      26
+Waiting:        0    1   2.0      0      15
+Total:          0    3   3.7      2      26
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      4
+  80%      5
+  90%      7
+  95%      9
+  98%     17
+  99%     21
+ 100%     26 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.341 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2930.38 [#/sec] (mean)
+Time per request:       3.413 [ms] (mean)
+Time per request:       0.341 [ms] (mean, across all concurrent requests)
+Transfer rate:          2931141.24 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    3   4.0      2      34
+Waiting:        0    1   2.1      0      18
+Total:          0    3   3.9      2      34
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      4
+  80%      5
+  90%      8
+  95%     12
+  98%     16
+  99%     20
+ 100%     34 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.304 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3288.41 [#/sec] (mean)
+Time per request:       3.041 [ms] (mean)
+Time per request:       0.304 [ms] (mean, across all concurrent requests)
+Transfer rate:          3289271.03 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   3.4      2      36
+Waiting:        0    1   1.7      0      12
+Total:          0    3   3.4      2      36
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      3
+  80%      5
+  90%      6
+  95%      9
+  98%     13
+  99%     18
+ 100%     36 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.375 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2667.68 [#/sec] (mean)
+Time per request:       3.749 [ms] (mean)
+Time per request:       0.375 [ms] (mean, across all concurrent requests)
+Transfer rate:          2668372.40 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       2
+Processing:     0    4   3.5      2      20
+Waiting:        0    1   2.5      0      19
+Total:          0    4   3.5      2      20
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      5
+  80%      6
+  90%      8
+  95%     11
+  98%     16
+  99%     17
+ 100%     20 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.301 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3325.68 [#/sec] (mean)
+Time per request:       3.007 [ms] (mean)
+Time per request:       0.301 [ms] (mean, across all concurrent requests)
+Transfer rate:          3326551.41 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    3   3.1      2      22
+Waiting:        0    1   1.9      0       9
+Total:          0    3   3.1      2      22
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      4
+  80%      5
+  90%      7
+  95%     10
+  98%     12
+  99%     15
+ 100%     22 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.298 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3359.37 [#/sec] (mean)
+Time per request:       2.977 [ms] (mean)
+Time per request:       0.298 [ms] (mean, across all concurrent requests)
+Transfer rate:          3360244.37 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       5
+Processing:     0    3   2.6      2      32
+Waiting:        0    1   1.5      0      14
+Total:          0    3   2.6      2      32
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      3
+  80%      4
+  90%      6
+  95%      8
+  98%     10
+  99%     14
+ 100%     32 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.268 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3725.94 [#/sec] (mean)
+Time per request:       2.684 [ms] (mean)
+Time per request:       0.268 [ms] (mean, across all concurrent requests)
+Transfer rate:          3726906.63 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       3
+Processing:     0    3   3.0      2      29
+Waiting:        0    1   1.4      0      10
+Total:          0    3   3.0      2      29
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      3
+  90%      5
+  95%      7
+  98%     11
+  99%     17
+ 100%     29 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.337 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2964.70 [#/sec] (mean)
+Time per request:       3.373 [ms] (mean)
+Time per request:       0.337 [ms] (mean, across all concurrent requests)
+Transfer rate:          2965475.28 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       3
+Processing:     0    3   3.2      2      28
+Waiting:        0    1   1.8      0      12
+Total:          0    3   3.2      2      28
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      5
+  80%      5
+  90%      6
+  95%      9
+  98%     13
+  99%     15
+ 100%     28 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.301 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3322.35 [#/sec] (mean)
+Time per request:       3.010 [ms] (mean)
+Time per request:       0.301 [ms] (mean, across all concurrent requests)
+Transfer rate:          3323213.71 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       1
+Processing:     0    3   3.1      2      28
+Waiting:        0    1   1.8      0      10
+Total:          0    3   3.1      2      28
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      4
+  80%      5
+  90%      6
+  95%      9
+  98%     14
+  99%     16
+ 100%     28 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.336 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2972.50 [#/sec] (mean)
+Time per request:       3.364 [ms] (mean)
+Time per request:       0.336 [ms] (mean, across all concurrent requests)
+Transfer rate:          2973276.45 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   3.7      2      33
+Waiting:        0    1   2.1      0      12
+Total:          0    3   3.7      2      33
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      4
+  80%      5
+  90%      7
+  95%     10
+  98%     16
+  99%     20
+ 100%     33 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.344 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2910.49 [#/sec] (mean)
+Time per request:       3.436 [ms] (mean)
+Time per request:       0.344 [ms] (mean, across all concurrent requests)
+Transfer rate:          2911246.83 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   3.3      2      33
+Waiting:        0    1   1.5      0      15
+Total:          0    3   3.3      2      33
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      4
+  80%      5
+  90%      7
+  95%      9
+  98%     13
+  99%     15
+ 100%     33 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.358 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2792.41 [#/sec] (mean)
+Time per request:       3.581 [ms] (mean)
+Time per request:       0.358 [ms] (mean, across all concurrent requests)
+Transfer rate:          2793142.79 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       2
+Processing:     0    3   3.7      2      35
+Waiting:        0    1   1.9      0      10
+Total:          0    4   3.7      2      35
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      5
+  80%      5
+  90%      8
+  95%     11
+  98%     14
+  99%     18
+ 100%     35 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.308 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3241.94 [#/sec] (mean)
+Time per request:       3.085 [ms] (mean)
+Time per request:       0.308 [ms] (mean, across all concurrent requests)
+Transfer rate:          3242788.27 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    3   3.6      2      34
+Waiting:        0    1   1.7      0      15
+Total:          0    3   3.6      2      34
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      3
+  80%      4
+  90%      7
+  95%     10
+  98%     15
+  99%     18
+ 100%     34 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.302 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3309.94 [#/sec] (mean)
+Time per request:       3.021 [ms] (mean)
+Time per request:       0.302 [ms] (mean, across all concurrent requests)
+Transfer rate:          3310806.11 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       1
+Processing:     0    3   3.1      2      26
+Waiting:        0    1   1.8      0      13
+Total:          0    3   3.1      2      26
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      3
+  80%      4
+  90%      7
+  95%      8
+  98%     13
+  99%     17
+ 100%     26 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.325 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3072.27 [#/sec] (mean)
+Time per request:       3.255 [ms] (mean)
+Time per request:       0.325 [ms] (mean, across all concurrent requests)
+Transfer rate:          3073073.20 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    3   3.7      2      35
+Waiting:        0    1   2.4      0      19
+Total:          0    3   3.7      2      35
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      4
+  80%      5
+  90%      7
+  95%     10
+  98%     16
+  99%     21
+ 100%     35 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.343 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2912.17 [#/sec] (mean)
+Time per request:       3.434 [ms] (mean)
+Time per request:       0.343 [ms] (mean, across all concurrent requests)
+Transfer rate:          2912925.48 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       1
+Processing:     0    3   3.2      2      28
+Waiting:        0    1   1.8      0      14
+Total:          0    3   3.2      2      28
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      4
+  80%      5
+  90%      6
+  95%      9
+  98%     12
+  99%     17
+ 100%     28 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.354 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2823.58 [#/sec] (mean)
+Time per request:       3.542 [ms] (mean)
+Time per request:       0.354 [ms] (mean, across all concurrent requests)
+Transfer rate:          2824318.79 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       2
+Processing:     0    3   3.6      2      31
+Waiting:        0    1   1.8      0      18
+Total:          0    4   3.6      2      31
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      5
+  80%      5
+  90%      7
+  95%     10
+  98%     16
+  99%     19
+ 100%     31 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.350 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2860.09 [#/sec] (mean)
+Time per request:       3.496 [ms] (mean)
+Time per request:       0.350 [ms] (mean, across all concurrent requests)
+Transfer rate:          2860838.59 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    3   4.1      2      37
+Waiting:        0    1   1.9      0      14
+Total:          0    3   4.1      2      37
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      5
+  80%      5
+  90%      7
+  95%     11
+  98%     17
+  99%     21
+ 100%     37 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.334 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2993.99 [#/sec] (mean)
+Time per request:       3.340 [ms] (mean)
+Time per request:       0.334 [ms] (mean, across all concurrent requests)
+Transfer rate:          2994765.74 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   3.2      2      28
+Waiting:        0    1   1.7      0      12
+Total:          0    3   3.2      2      28
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      5
+  80%      5
+  90%      7
+  95%      9
+  98%     14
+  99%     17
+ 100%     28 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.367 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2726.27 [#/sec] (mean)
+Time per request:       3.668 [ms] (mean)
+Time per request:       0.367 [ms] (mean, across all concurrent requests)
+Transfer rate:          2726977.34 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       3
+Processing:     0    4   3.7      2      27
+Waiting:        0    1   2.1      0      13
+Total:          0    4   3.7      2      27
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      5
+  80%      6
+  90%      8
+  95%     12
+  98%     15
+  99%     18
+ 100%     27 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.367 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2722.56 [#/sec] (mean)
+Time per request:       3.673 [ms] (mean)
+Time per request:       0.367 [ms] (mean, across all concurrent requests)
+Transfer rate:          2723272.58 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       2
+Processing:     0    4   3.3      2      23
+Waiting:        0    1   2.3      0      19
+Total:          0    4   3.3      2      23
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      5
+  80%      6
+  90%      8
+  95%     10
+  98%     14
+  99%     18
+ 100%     23 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.342 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2926.45 [#/sec] (mean)
+Time per request:       3.417 [ms] (mean)
+Time per request:       0.342 [ms] (mean, across all concurrent requests)
+Transfer rate:          2927212.59 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       2
+Processing:     0    3   3.8      2      33
+Waiting:        0    1   1.6      0      12
+Total:          0    3   3.8      2      33
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      4
+  80%      5
+  90%      7
+  95%     12
+  98%     16
+  99%     19
+ 100%     33 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.385 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2597.62 [#/sec] (mean)
+Time per request:       3.850 [ms] (mean)
+Time per request:       0.385 [ms] (mean, across all concurrent requests)
+Transfer rate:          2598295.81 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.3      0       9
+Processing:     0    4   3.4      3      27
+Waiting:        0    1   1.8      0      15
+Total:          0    4   3.4      3      27
+
+Percentage of the requests served within a certain time (ms)
+  50%      3
+  66%      5
+  75%      5
+  80%      6
+  90%      7
+  95%      9
+  98%     16
+  99%     19
+ 100%     27 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.370 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2699.84 [#/sec] (mean)
+Time per request:       3.704 [ms] (mean)
+Time per request:       0.370 [ms] (mean, across all concurrent requests)
+Transfer rate:          2700546.29 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    4   4.1      2      37
+Waiting:        0    1   1.9      0      16
+Total:          0    4   4.1      2      37
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      5
+  80%      6
+  90%      8
+  95%     11
+  98%     17
+  99%     22
+ 100%     37 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.363 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2757.49 [#/sec] (mean)
+Time per request:       3.626 [ms] (mean)
+Time per request:       0.363 [ms] (mean, across all concurrent requests)
+Transfer rate:          2758206.26 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    4   3.7      2      30
+Waiting:        0    1   1.7      0       9
+Total:          0    4   3.7      2      30
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      5
+  80%      5
+  90%      7
+  95%     11
+  98%     16
+  99%     18
+ 100%     30 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.339 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2954.04 [#/sec] (mean)
+Time per request:       3.385 [ms] (mean)
+Time per request:       0.339 [ms] (mean, across all concurrent requests)
+Transfer rate:          2954814.18 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       5
+Processing:     0    3   3.8      2      27
+Waiting:        0    1   2.0      0      18
+Total:          0    3   3.9      2      27
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      4
+  80%      5
+  90%      8
+  95%     12
+  98%     16
+  99%     21
+ 100%     27 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.283 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3530.86 [#/sec] (mean)
+Time per request:       2.832 [ms] (mean)
+Time per request:       0.283 [ms] (mean, across all concurrent requests)
+Transfer rate:          3531782.14 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       4
+Processing:     0    3   2.5      2      19
+Waiting:        0    1   1.1      0      10
+Total:          0    3   2.5      2      19
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      4
+  80%      4
+  90%      6
+  95%      7
+  98%     12
+  99%     15
+ 100%     19 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.322 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3106.18 [#/sec] (mean)
+Time per request:       3.219 [ms] (mean)
+Time per request:       0.322 [ms] (mean, across all concurrent requests)
+Transfer rate:          3106988.41 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   3.1      2      20
+Waiting:        0    1   1.8      0      15
+Total:          0    3   3.1      2      20
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      4
+  80%      5
+  90%      7
+  95%     10
+  98%     13
+  99%     16
+ 100%     20 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.332 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3009.41 [#/sec] (mean)
+Time per request:       3.323 [ms] (mean)
+Time per request:       0.332 [ms] (mean, across all concurrent requests)
+Transfer rate:          3010195.11 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   2.9      2      30
+Waiting:        0    1   1.4      0      10
+Total:          0    3   2.9      3      30
+
+Percentage of the requests served within a certain time (ms)
+  50%      3
+  66%      4
+  75%      4
+  80%      5
+  90%      6
+  95%      8
+  98%     12
+  99%     15
+ 100%     30 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.246 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    4057.14 [#/sec] (mean)
+Time per request:       2.465 [ms] (mean)
+Time per request:       0.246 [ms] (mean, across all concurrent requests)
+Transfer rate:          4058198.64 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       2
+Processing:     0    2   1.6      2      10
+Waiting:        0    1   1.1      0       8
+Total:          0    2   1.6      2      10
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      3
+  80%      4
+  90%      5
+  95%      6
+  98%      7
+  99%      8
+ 100%     10 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.326 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3067.94 [#/sec] (mean)
+Time per request:       3.260 [ms] (mean)
+Time per request:       0.326 [ms] (mean, across all concurrent requests)
+Transfer rate:          3068736.32 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       2
+Processing:     0    3   3.2      2      20
+Waiting:        0    1   1.8      0      10
+Total:          0    3   3.2      2      20
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      4
+  80%      5
+  90%      7
+  95%     10
+  98%     14
+  99%     16
+ 100%     20 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.307 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3257.92 [#/sec] (mean)
+Time per request:       3.069 [ms] (mean)
+Time per request:       0.307 [ms] (mean, across all concurrent requests)
+Transfer rate:          3258772.75 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       2
+Processing:     0    3   3.5      2      29
+Waiting:        0    1   1.9      0      11
+Total:          0    3   3.5      2      29
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      3
+  80%      4
+  90%      7
+  95%     11
+  98%     13
+  99%     16
+ 100%     29 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.340 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2938.86 [#/sec] (mean)
+Time per request:       3.403 [ms] (mean)
+Time per request:       0.340 [ms] (mean, across all concurrent requests)
+Transfer rate:          2939626.24 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       2
+Processing:     0    3   3.5      2      36
+Waiting:        0    1   2.1      0      20
+Total:          0    3   3.5      2      36
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      5
+  80%      6
+  90%      7
+  95%      9
+  98%     13
+  99%     16
+ 100%     36 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.336 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2972.78 [#/sec] (mean)
+Time per request:       3.364 [ms] (mean)
+Time per request:       0.336 [ms] (mean, across all concurrent requests)
+Transfer rate:          2973550.45 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   2.9      2      22
+Waiting:        0    1   1.8      0      16
+Total:          0    3   2.9      2      22
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      4
+  80%      5
+  90%      6
+  95%     10
+  98%     12
+  99%     15
+ 100%     22 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.297 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3366.71 [#/sec] (mean)
+Time per request:       2.970 [ms] (mean)
+Time per request:       0.297 [ms] (mean, across all concurrent requests)
+Transfer rate:          3367586.48 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   2.7      2      22
+Waiting:        0    1   1.4      0       8
+Total:          0    3   2.7      2      22
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      3
+  80%      4
+  90%      6
+  95%      8
+  98%     10
+  99%     15
+ 100%     22 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.333 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3001.90 [#/sec] (mean)
+Time per request:       3.331 [ms] (mean)
+Time per request:       0.333 [ms] (mean, across all concurrent requests)
+Transfer rate:          3002685.93 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       1
+Processing:     0    3   3.8      2      29
+Waiting:        0    1   2.0      0      14
+Total:          0    3   3.8      2      29
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      5
+  80%      5
+  90%      7
+  95%     11
+  98%     17
+  99%     19
+ 100%     29 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.308 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3251.76 [#/sec] (mean)
+Time per request:       3.075 [ms] (mean)
+Time per request:       0.308 [ms] (mean, across all concurrent requests)
+Transfer rate:          3252605.45 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   3.1      2      25
+Waiting:        0    1   1.8      0      13
+Total:          0    3   3.1      2      25
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      4
+  80%      5
+  90%      7
+  95%      9
+  98%     13
+  99%     18
+ 100%     25 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.288 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3467.09 [#/sec] (mean)
+Time per request:       2.884 [ms] (mean)
+Time per request:       0.288 [ms] (mean, across all concurrent requests)
+Transfer rate:          3467997.83 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   2.2      2      12
+Waiting:        0    1   1.4      0      10
+Total:          0    3   2.2      2      12
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      4
+  80%      4
+  90%      6
+  95%      8
+  98%     10
+  99%     11
+ 100%     12 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.324 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3090.58 [#/sec] (mean)
+Time per request:       3.236 [ms] (mean)
+Time per request:       0.324 [ms] (mean, across all concurrent requests)
+Transfer rate:          3091384.52 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       2
+Processing:     0    3   3.4      2      28
+Waiting:        0    1   2.1      0      13
+Total:          0    3   3.4      2      28
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      5
+  80%      5
+  90%      7
+  95%     10
+  98%     14
+  99%     14
+ 100%     28 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.333 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3002.30 [#/sec] (mean)
+Time per request:       3.331 [ms] (mean)
+Time per request:       0.333 [ms] (mean, across all concurrent requests)
+Transfer rate:          3003082.59 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       3
+Processing:     0    3   3.7      2      28
+Waiting:        0    1   2.1      0      16
+Total:          0    3   3.7      2      28
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      4
+  80%      5
+  90%      6
+  95%     11
+  98%     17
+  99%     20
+ 100%     28 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.325 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3078.69 [#/sec] (mean)
+Time per request:       3.248 [ms] (mean)
+Time per request:       0.325 [ms] (mean, across all concurrent requests)
+Transfer rate:          3079487.78 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   3.3      2      29
+Waiting:        0    1   1.6      0      12
+Total:          0    3   3.3      2      29
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      5
+  80%      5
+  90%      7
+  95%      9
+  98%     12
+  99%     19
+ 100%     29 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.309 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3239.77 [#/sec] (mean)
+Time per request:       3.087 [ms] (mean)
+Time per request:       0.309 [ms] (mean, across all concurrent requests)
+Transfer rate:          3240613.55 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   3.1      2      22
+Waiting:        0    1   1.9      0      14
+Total:          0    3   3.1      2      22
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      4
+  80%      5
+  90%      7
+  95%     10
+  98%     13
+  99%     15
+ 100%     22 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.381 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2622.82 [#/sec] (mean)
+Time per request:       3.813 [ms] (mean)
+Time per request:       0.381 [ms] (mean, across all concurrent requests)
+Transfer rate:          2623503.99 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    4   3.3      3      29
+Waiting:        0    1   1.9      0      16
+Total:          0    4   3.3      3      29
+
+Percentage of the requests served within a certain time (ms)
+  50%      3
+  66%      4
+  75%      5
+  80%      6
+  90%      8
+  95%     10
+  98%     13
+  99%     17
+ 100%     29 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.339 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2948.82 [#/sec] (mean)
+Time per request:       3.391 [ms] (mean)
+Time per request:       0.339 [ms] (mean, across all concurrent requests)
+Transfer rate:          2949586.26 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   4.1      2      39
+Waiting:        0    1   2.0      0      18
+Total:          0    3   4.1      2      39
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      4
+  80%      5
+  90%      8
+  95%     11
+  98%     16
+  99%     24
+ 100%     39 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.364 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2745.50 [#/sec] (mean)
+Time per request:       3.642 [ms] (mean)
+Time per request:       0.364 [ms] (mean, across all concurrent requests)
+Transfer rate:          2746211.19 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       2
+Processing:     0    4   3.3      2      33
+Waiting:        0    1   1.7      0      12
+Total:          0    4   3.4      2      33
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      5
+  80%      5
+  90%      8
+  95%      9
+  98%     12
+  99%     15
+ 100%     33 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.370 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2703.23 [#/sec] (mean)
+Time per request:       3.699 [ms] (mean)
+Time per request:       0.370 [ms] (mean, across all concurrent requests)
+Transfer rate:          2703933.58 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       2
+Processing:     0    4   3.4      2      26
+Waiting:        0    1   1.8      0      13
+Total:          0    4   3.4      2      26
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      5
+  75%      5
+  80%      6
+  90%      8
+  95%     10
+  98%     14
+  99%     16
+ 100%     26 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.320 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3124.95 [#/sec] (mean)
+Time per request:       3.200 [ms] (mean)
+Time per request:       0.320 [ms] (mean, across all concurrent requests)
+Transfer rate:          3125765.98 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   3.9      2      35
+Waiting:        0    1   2.1      0      17
+Total:          0    3   3.9      2      35
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      3
+  80%      4
+  90%      6
+  95%     11
+  98%     17
+  99%     21
+ 100%     35 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.310 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3227.24 [#/sec] (mean)
+Time per request:       3.099 [ms] (mean)
+Time per request:       0.310 [ms] (mean, across all concurrent requests)
+Transfer rate:          3228084.57 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    3   3.7      2      28
+Waiting:        0    1   1.7      0      12
+Total:          0    3   3.7      2      28
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      4
+  90%      8
+  95%     11
+  98%     16
+  99%     20
+ 100%     28 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.359 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2788.88 [#/sec] (mean)
+Time per request:       3.586 [ms] (mean)
+Time per request:       0.359 [ms] (mean, across all concurrent requests)
+Transfer rate:          2789606.24 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       2
+Processing:     0    3   3.1      2      27
+Waiting:        0    1   1.8      0      12
+Total:          0    4   3.1      2      27
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      5
+  80%      5
+  90%      6
+  95%     10
+  98%     13
+  99%     15
+ 100%     27 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.351 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2849.85 [#/sec] (mean)
+Time per request:       3.509 [ms] (mean)
+Time per request:       0.351 [ms] (mean, across all concurrent requests)
+Transfer rate:          2850590.32 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   3.7      2      31
+Waiting:        0    1   1.9      0      16
+Total:          0    3   3.7      2      31
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      4
+  80%      5
+  90%      8
+  95%     11
+  98%     15
+  99%     19
+ 100%     31 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.377 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2654.75 [#/sec] (mean)
+Time per request:       3.767 [ms] (mean)
+Time per request:       0.377 [ms] (mean, across all concurrent requests)
+Transfer rate:          2655444.34 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    4   3.5      3      26
+Waiting:        0    1   1.8      0      13
+Total:          0    4   3.5      3      26
+
+Percentage of the requests served within a certain time (ms)
+  50%      3
+  66%      4
+  75%      5
+  80%      6
+  90%      8
+  95%     11
+  98%     15
+  99%     19
+ 100%     26 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.323 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3099.45 [#/sec] (mean)
+Time per request:       3.226 [ms] (mean)
+Time per request:       0.323 [ms] (mean, across all concurrent requests)
+Transfer rate:          3100257.08 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       7
+Processing:     0    3   3.5      2      28
+Waiting:        0    1   1.7      0      13
+Total:          0    3   3.5      2      28
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      4
+  80%      5
+  90%      7
+  95%     11
+  98%     14
+  99%     19
+ 100%     28 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.316 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3164.32 [#/sec] (mean)
+Time per request:       3.160 [ms] (mean)
+Time per request:       0.316 [ms] (mean, across all concurrent requests)
+Transfer rate:          3165141.71 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       2
+Processing:     0    3   2.7      2      19
+Waiting:        0    1   1.6      0      11
+Total:          0    3   2.8      2      19
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      4
+  80%      5
+  90%      7
+  95%      8
+  98%     12
+  99%     13
+ 100%     19 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.348 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2872.44 [#/sec] (mean)
+Time per request:       3.481 [ms] (mean)
+Time per request:       0.348 [ms] (mean, across all concurrent requests)
+Transfer rate:          2873189.62 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       3
+Processing:     0    3   3.4      2      34
+Waiting:        0    1   2.0      0      15
+Total:          0    3   3.5      2      34
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      5
+  80%      6
+  90%      7
+  95%     10
+  98%     12
+  99%     16
+ 100%     34 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.301 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3317.05 [#/sec] (mean)
+Time per request:       3.015 [ms] (mean)
+Time per request:       0.301 [ms] (mean, across all concurrent requests)
+Transfer rate:          3317911.53 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       4
+Processing:     0    3   2.6      2      22
+Waiting:        0    1   1.6      0      12
+Total:          0    3   2.6      2      23
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      3
+  80%      4
+  90%      5
+  95%      8
+  98%     12
+  99%     14
+ 100%     23 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.323 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3091.79 [#/sec] (mean)
+Time per request:       3.234 [ms] (mean)
+Time per request:       0.323 [ms] (mean, across all concurrent requests)
+Transfer rate:          3092598.38 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    3   3.0      2      25
+Waiting:        0    1   1.8      0      13
+Total:          0    3   3.0      2      25
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      5
+  80%      5
+  90%      7
+  95%      9
+  98%     13
+  99%     14
+ 100%     25 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.289 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3463.73 [#/sec] (mean)
+Time per request:       2.887 [ms] (mean)
+Time per request:       0.289 [ms] (mean, across all concurrent requests)
+Transfer rate:          3464634.41 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       1
+Processing:     0    3   3.1      2      26
+Waiting:        0    1   1.6      0      13
+Total:          0    3   3.1      2      26
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      3
+  80%      4
+  90%      6
+  95%      9
+  98%     14
+  99%     17
+ 100%     26 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.323 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3099.06 [#/sec] (mean)
+Time per request:       3.227 [ms] (mean)
+Time per request:       0.323 [ms] (mean, across all concurrent requests)
+Transfer rate:          3099863.15 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       2
+Processing:     0    3   3.1      2      25
+Waiting:        0    1   1.7      0      10
+Total:          0    3   3.1      2      25
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      4
+  80%      5
+  90%      7
+  95%     10
+  98%     13
+  99%     15
+ 100%     25 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.286 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3490.50 [#/sec] (mean)
+Time per request:       2.865 [ms] (mean)
+Time per request:       0.286 [ms] (mean, across all concurrent requests)
+Transfer rate:          3491408.98 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       2
+Processing:     0    3   2.6      2      17
+Waiting:        0    1   1.5      0       9
+Total:          0    3   2.6      2      17
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      4
+  80%      5
+  90%      6
+  95%      8
+  98%     11
+  99%     12
+ 100%     17 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.349 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2862.63 [#/sec] (mean)
+Time per request:       3.493 [ms] (mean)
+Time per request:       0.349 [ms] (mean, across all concurrent requests)
+Transfer rate:          2863377.34 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.3      0       3
+Processing:     0    3   2.8      2      18
+Waiting:        0    1   1.8      0      11
+Total:          0    3   2.9      2      18
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      5
+  80%      6
+  90%      7
+  95%      9
+  98%     11
+  99%     14
+ 100%     18 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.307 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3257.62 [#/sec] (mean)
+Time per request:       3.070 [ms] (mean)
+Time per request:       0.307 [ms] (mean, across all concurrent requests)
+Transfer rate:          3258464.89 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    3   3.8      2      39
+Waiting:        0    1   1.9      0      15
+Total:          0    3   3.8      2      39
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      3
+  80%      4
+  90%      7
+  95%     11
+  98%     16
+  99%     20
+ 100%     39 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.290 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3444.42 [#/sec] (mean)
+Time per request:       2.903 [ms] (mean)
+Time per request:       0.290 [ms] (mean, across all concurrent requests)
+Transfer rate:          3445313.85 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   3.0      2      31
+Waiting:        0    1   1.9      0      15
+Total:          0    3   3.1      2      31
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      4
+  80%      5
+  90%      6
+  95%      8
+  98%     10
+  99%     14
+ 100%     31 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.323 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3096.02 [#/sec] (mean)
+Time per request:       3.230 [ms] (mean)
+Time per request:       0.323 [ms] (mean, across all concurrent requests)
+Transfer rate:          3096830.42 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       1
+Processing:     0    3   3.5      2      27
+Waiting:        0    1   1.8      0      13
+Total:          0    3   3.5      2      27
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      4
+  80%      5
+  90%      8
+  95%     11
+  98%     15
+  99%     17
+ 100%     27 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.300 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3327.91 [#/sec] (mean)
+Time per request:       3.005 [ms] (mean)
+Time per request:       0.300 [ms] (mean, across all concurrent requests)
+Transfer rate:          3328776.57 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       2
+Processing:     0    3   3.1      2      24
+Waiting:        0    1   1.5      0      13
+Total:          0    3   3.1      2      24
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      3
+  80%      4
+  90%      6
+  95%      9
+  98%     14
+  99%     16
+ 100%     24 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.328 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3046.75 [#/sec] (mean)
+Time per request:       3.282 [ms] (mean)
+Time per request:       0.328 [ms] (mean, across all concurrent requests)
+Transfer rate:          3047540.64 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   3.1      2      23
+Waiting:        0    1   1.9      0      17
+Total:          0    3   3.1      2      23
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      4
+  80%      5
+  90%      6
+  95%     11
+  98%     14
+  99%     17
+ 100%     23 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.315 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3177.91 [#/sec] (mean)
+Time per request:       3.147 [ms] (mean)
+Time per request:       0.315 [ms] (mean, across all concurrent requests)
+Transfer rate:          3178740.85 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   2.8      2      29
+Waiting:        0    1   1.6      0      10
+Total:          0    3   2.8      2      29
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      4
+  80%      5
+  90%      7
+  95%      9
+  98%     11
+  99%     13
+ 100%     29 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.334 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2995.30 [#/sec] (mean)
+Time per request:       3.339 [ms] (mean)
+Time per request:       0.334 [ms] (mean, across all concurrent requests)
+Transfer rate:          2996084.37 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       2
+Processing:     0    3   3.2      2      21
+Waiting:        0    1   2.1      0      17
+Total:          0    3   3.2      2      21
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      5
+  80%      5
+  90%      7
+  95%     10
+  98%     13
+  99%     16
+ 100%     21 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.344 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2908.58 [#/sec] (mean)
+Time per request:       3.438 [ms] (mean)
+Time per request:       0.344 [ms] (mean, across all concurrent requests)
+Transfer rate:          2909341.62 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       2
+Processing:     0    3   3.1      2      24
+Waiting:        0    1   1.5      0      14
+Total:          0    3   3.1      2      24
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      5
+  80%      5
+  90%      7
+  95%      9
+  98%     13
+  99%     15
+ 100%     24 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.360 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    2775.08 [#/sec] (mean)
+Time per request:       3.603 [ms] (mean)
+Time per request:       0.360 [ms] (mean, across all concurrent requests)
+Transfer rate:          2775803.36 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    4   3.6      2      25
+Waiting:        0    1   2.0      0      11
+Total:          0    4   3.6      2      25
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      4
+  75%      5
+  80%      6
+  90%      8
+  95%     11
+  98%     16
+  99%     18
+ 100%     25 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.317 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3154.42 [#/sec] (mean)
+Time per request:       3.170 [ms] (mean)
+Time per request:       0.317 [ms] (mean, across all concurrent requests)
+Transfer rate:          3155247.36 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   3.8      2      35
+Waiting:        0    1   1.8      0      16
+Total:          0    3   3.9      2      35
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      3
+  80%      4
+  90%      8
+  95%     11
+  98%     17
+  99%     20
+ 100%     35 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.330 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3030.04 [#/sec] (mean)
+Time per request:       3.300 [ms] (mean)
+Time per request:       0.330 [ms] (mean, across all concurrent requests)
+Transfer rate:          3030826.81 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    3   3.5      2      26
+Waiting:        0    1   1.9      0      12
+Total:          0    3   3.5      2      26
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      4
+  80%      5
+  90%      7
+  95%     11
+  98%     13
+  99%     18
+ 100%     26 (longest request)
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        Apache/2.4.66
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /1000kb.bin
+Document Length:        1024000 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.324 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      1024267000 bytes
+HTML transferred:       1024000000 bytes
+Requests per second:    3081.90 [#/sec] (mean)
+Time per request:       3.245 [ms] (mean)
+Time per request:       0.324 [ms] (mean, across all concurrent requests)
+Transfer rate:          3082705.11 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       4
+Processing:     0    3   3.3      2      23
+Waiting:        0    1   1.6      0      12
+Total:          0    3   3.3      2      23
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      4
+  80%      5
+  90%      7
+  95%     11
+  98%     14
+  99%     17
+ 100%     23 (longest request)

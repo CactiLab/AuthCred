@@ -33,7 +33,7 @@ if ! [[ "$REPETITIONS" =~ ^[1-9][0-9]*$ ]]; then
     exit 1
 fi
 
-ROOT="$HOME/authcred-io-eval"
+ROOT="you path"
 TEST_FILE="$ROOT/fio.dat"
 
 OUTPUT_DIR="$ROOT/results/$KERNEL_LABEL/$SESSION_LABEL"
