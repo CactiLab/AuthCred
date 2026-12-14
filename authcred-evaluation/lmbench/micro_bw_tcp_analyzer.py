@@ -2,7 +2,8 @@ from pathlib import Path
 import statistics
 
 # Define the root directory to search
-root_dir = Path("your dir path")
+root_dir = Path("./raw/bw_tcp/authcred")
+# root_dir = Path("./raw/bw_tcp/baseline")
 
 acc = [[]]
 

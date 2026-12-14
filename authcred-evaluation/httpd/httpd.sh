@@ -1,8 +1,8 @@
 # 1. Check for syntax errors in httpd.conf
-# sudo /usr/local/apache2/bin/apachectl -t
+sudo /usr/local/apache2/bin/apachectl -t
 
 # 2. Start the Apache server daemon
-# sudo /usr/local/apache2/bin/apachectl -k start
+sudo /usr/local/apache2/bin/apachectl -k start
 
 for i in {1..100}; do
 	echo "$i"
@@ -13,3 +13,6 @@ for i in {1..100}; do
 	/usr/local/apache2/bin/ab -n 1000 -c 10 http://127.0.0.1/10kb.bin >> /pathtotheoutputofhttd/httpd_1000_10.txt
 	/usr/local/apache2/bin/ab -n 1000 -c 10 http://127.0.0.1/1000kb.bin >> /pathtotheoutputofhttd/httpd_1000_1000.txt
 done
+
+#3. Stop the Apache server
+sudo /usr/local/apache2/bin/apachectl stop

@@ -1,7 +1,8 @@
 from pathlib import Path
 import statistics
 
-root_dir = Path("path to the latency results")
+root_dir = Path("./raw/lat/authcred")
+# root_dir = Path("./raw/lat/baseline")
 
 acc = []
 for i in range(23):

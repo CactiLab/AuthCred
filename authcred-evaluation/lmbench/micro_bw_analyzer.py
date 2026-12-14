@@ -1,7 +1,8 @@
 from pathlib import Path
 import statistics
 
-root_dir = Path("path to the bandwidth results output")
+root_dir = Path("./raw/bw/authcred")
+# root_dir = Path("./raw/bw/baseline")
 
 acc = []
 for i in range(6):
