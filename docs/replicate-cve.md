@@ -8,7 +8,7 @@ You can test the exploit on both vulnerable kernels.
 
 ## Exploit Files
 
-The `cve-2023-2163-experiment/cve-2023-2163` directory contains exploit files.
+The `cve-2023-2163/exploit` directory contains exploit files.
 The `exploit_probe.c` file is our porting to AArch64.
 
 ## Compile the Exploit
@@ -24,7 +24,7 @@ Then run the exploit with `sudo`:
 sudo ./exploit_probe
 ```
 
-Immediately after running the exploit, check the return code of the exploting program.
+Immediately after running the exploit, check the return code of the exploiting program.
 ```shell
 rc=$?
 echo "exit=$rc"

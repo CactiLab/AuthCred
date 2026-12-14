@@ -9,7 +9,7 @@ import statistics
 from pathlib import Path
 from typing import Any
 
-ROOT = "./raw/"
+ROOT = Path("./raw")
 RESULTS = ROOT / "results" # change it to your path
 
 KERNELS = ("baseline", "authcred")

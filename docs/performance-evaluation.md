@@ -1,19 +1,19 @@
 # Performance Evaluation
 
-This instruction is for running the performance evaluation.
+This document describes how to run the performance evaluation.
 
-You can find all performance evaluation scripts in the `authcred-evaluation` directory.
+You can find all performance evaluation scripts in the `performance-evaluation` directory.
 
-The `.sh` scripts are used for running the test, please replace the path and placeholders to your own path.
+The `.sh` scripts run the tests; replace the paths and placeholders with your own paths.
 Please also replace the testing programs with the correct paths, such as `/lmbench/bin/lat_syscall`.
 
-The Python analyzers deals with the printing data of running.
+The Python analyzers parse and summarize the output of the test runs.
 
-The `raw` directories are raw data in the Evaluation Section.
+The `raw` directories contain the raw data reported in the Evaluation section of the paper.
 
 ## Requirements
 
-Please make sure you have the AuthCred kernel and the original 6.5-14 kernel installed.
+Performance is measured by comparing AuthCred with the original Asahi Linux 6.5-14 kernel, so both kernels must be installed. Run every benchmark on each kernel.
 See `docs/run-authcred.md` and `docs/build-original-kernel.md` for details.
 
 ## lmbench
@@ -28,12 +28,12 @@ git clone https://github.com/intel/lmbench.git
 cd lmbench
 git checkout 701c6c35b0270d4634fb1dc5272721340322b8ed
 ```
-`authcred-evaluation/lmbench/lat_syscall.c` contains the cred syscall benchmarks we added.
+`performance-evaluation/lmbench/lat_syscall.c` contains the cred syscall benchmarks we added.
 Replace this file.
 
 ```shell
 cd lmbench
-cp authcred-evaluation/lmbench/lat_syscall.c ./src
+cp performance-evaluation/lmbench/lat_syscall.c ./src
 ```
 
 Compile lmbench with `make` at the current `lmbench` directory.
@@ -116,25 +116,25 @@ Results will be printed on the terminal and saved in `~/.phoronix-test-suite/tes
 
 ## io_uring
 
-If you don't have ```fio``` installed, you can either donwload it from a package manager like pacman or compile it from the source.
+If you don't have ```fio``` installed, you can either download it from a package manager like pacman or compile it from the source.
 Make sure you can run ```fio``` directly from your terminal.
 
 We compiled using this repo: https://github.com/axboe/fio.git (commit hash: c76c61b0fbe1b90a7886b8790805cf9903285074)
 
-Please configure your pathes to make sure the `fio` command is in your PATH environment varaible.
+Please configure your paths to make sure the `fio` command is in your PATH environment variable.
 
 We ran the evaluation script 20 times for both baseline and Authcred in the following order:
 
 ```shell
-cd authcred-evaluation/iouring
+cd performance-evaluation/iouring
 mkdir results
 # reboot to authcred
-authcred-evaluation/iouring/run-tests-sessions.sh authcred session1 5
+./run-tests-sessions.sh authcred session1 5
 # reboot to baseline
-authcred-evaluation/iouring/run-tests-sessions.sh baseline session1 5
+./run-tests-sessions.sh baseline session1 5
 # reboot to baseline
-authcred-evaluation/iouring/run-tests-sessions.sh baseline session2 5
+./run-tests-sessions.sh baseline session2 5
 # reboot to authcred
-authcred-evaluation/iouring/run-tests-sessions.sh authcred session2 5
-python authcred-evaluation/analyze-sessions-1.py
+./run-tests-sessions.sh authcred session2 5
+python analyze-sessions-1.py
 ```

@@ -2,13 +2,13 @@
 
 **Make sure you have read `docs/run-authcred.md` and understood it before reading this doc.**
 
-Copy the `original-6-5-14-kernel/PKGBUILD` to `PKGBUILDs/linux-asahi`; copy the `original-6-5-14-kernel/config` to `PKGBUILDs/linux-asahi`;
+Copy the `asahi-6.5-14-baseline/PKGBUILD` to `PKGBUILDs/linux-asahi`; copy the `asahi-6.5-14-baseline/config` to `PKGBUILDs/linux-asahi`;
 
 Go to `PKGBUILDs/linux-asahi`.
 
 ```shell
-cp original-6-5-14-kernel/PKGBUILD PKGBUILDs/linux-asahi
-cp original-6-5-14-kernel/config PKGBUILDs/linux-asahi
+cp asahi-6.5-14-baseline/PKGBUILD PKGBUILDs/linux-asahi
+cp asahi-6.5-14-baseline/config PKGBUILDs/linux-asahi
 cd PKGBUILDs/linux-asahi
 ```
 
