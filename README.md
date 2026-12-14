@@ -78,9 +78,9 @@ Read `docs/run-authcred.md` and follow the instructions to install the AuthCred 
 
 Read `docs/build-original-kernel.md` and follow the instructions to build the unmodified Asahi Linux 6.5-14 kernel, which serves as the baseline for the performance evaluation.
 
-### Read AuthCred Source Code
+### Obtain the AuthCred Source Code
 
-Read `docs/read-authcred-code.md` and follow the instructions to view the AuthCred source code.
+The AuthCred implementation is distributed as a patch against Asahi Linux 6.5-14. To browse it in the context of the full kernel tree, follow `docs/obtain-authcred-source.md` to download the kernel and apply the patch.
 
 ### Replicate `CVE-2023-2163`
 

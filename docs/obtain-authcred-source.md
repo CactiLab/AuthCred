@@ -1,20 +1,18 @@
-# Read AuthCred Source Code
+# Obtain the AuthCred Source Code
 
-## Use The Script
+## Using the Script
 
 The AuthCred source code is in the `authcred-kernel/authcred.patch` patch file.
-To get the complete Linux code with AuthCred, apply this patch to the corresponding Linux kernel code (asahi 6.5-14).
-You can run the script in `authcred-kernel/read-code.sh`
+To get the complete Linux source code with AuthCred, apply this patch to the corresponding Linux kernel source (Asahi Linux 6.5-14).
+The script `authcred-kernel/obtain-authcred-source.sh` does this for you; you can run it from any directory:
 ```shell
-cd authcred-kernel
-chmod +x ./read-code.sh
-./read-code.sh
+./authcred-kernel/obtain-authcred-source.sh
 ```
-Then, you can see a directory named `linux` in `authcred-kernel`, this is the complete code repo.
+The script creates a directory named `linux` in `authcred-kernel`, which contains the complete source tree with AuthCred applied.
 
-## You can also do it step by step
+## Manual Steps
 
-### Clone the Original Code Repo
+### Fetch the Asahi Linux 6.5-14 Source
 
 Run the following commands from the repository root. As the repo has too many commit logs, you may need to use `--depth 1` to save storage and cloning time.
 ```shell
