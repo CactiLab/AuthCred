@@ -26,7 +26,7 @@ Now boot into your Asahi Alarm Arch Linux system, and do the initial setup just 
 #### Environment Setup
 
 From the repository root on an up-to-date Asahi ALARM system, run
-[environment setup](../setup-scripts/setup-environment.sh) as a regular user.
+[environment setup](../setup-environment.sh) as a regular user.
 
 ```bash
 bash setup-environment.sh
@@ -51,11 +51,11 @@ pinned package. Reboot manually after installation before continuing.
 
 We have 5 experiments kernels, run the corresponding scirpts without using root.
 
-- Original 6.5-14 kernel: `setup-scripts/build-ori.sh`
-- AuthCred Kernel: `setup-scripts/build-authcred.sh`
-- Original kernel with CVE vulnerability: `setup-scripts/build-cve-ori.sh`
-- Authcred Kernel with CVE vulnerability: `setup-scripts/build-cve-authcred.sh`
-- Security evaluation kernel: `setup-scripts/build-sec-eval.sh`
+- Original 6.5-14 kernel: `build-ori.sh`
+- AuthCred Kernel: `build-authcred.sh`
+- Original kernel with CVE vulnerability: `build-cve-ori.sh`
+- Authcred Kernel with CVE vulnerability: `build-cve-authcred.sh`
+- Security evaluation kernel: `build-sec-eval.sh`
 
 After installing, you can delete the ~/authcred-build/build.* directories to free up space.
 These are building files.

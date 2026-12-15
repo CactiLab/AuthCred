@@ -72,12 +72,11 @@ Please read this section and the corresponding documentation before getting star
 
 ### Quick Start (Use Script to Build Kernels Automatically)
 
-We recommend to use the scripts in `setup-scripts` to set up the environment and install kernels on your Mac device.
+We recommend to use the scripts in the root directory to set up the environment and install kernels on your Mac device.
 
-Please first run `setup-scripts/setup-environment.sh`
+Please first run `setup-environment.sh`
 
 ```bash
-cd setup-scripts
 ./setup-environment.sh
 ```
 
@@ -95,11 +94,11 @@ If you install m1n1, reboot your computer.
 
 Next, compile and install kernels.
 
-- Original 6.5-14 kernel: `setup-scripts/build-ori.sh`
-- AuthCred Kernel: `setup-scripts/build-authcred.sh`
-- Original kernel with CVE vulnerability: `setup-scripts/build-cve-ori.sh`
-- Authcred Kernel with CVE vulnerability: `setup-scripts/build-cve-authcred.sh`
-- Security evaluation kernel: `setup-scripts/build-sec-eval.sh`
+- Original 6.5-14 kernel: `build-ori.sh`
+- AuthCred Kernel: `build-authcred.sh`
+- Original kernel with CVE vulnerability: `build-cve-ori.sh`
+- Authcred Kernel with CVE vulnerability: `build-cve-authcred.sh`
+- Security evaluation kernel: `build-sec-eval.sh`
 
 You can run them one by one, or keep reading and only execute a script when you need it.
 After installing, you can delete the ~/authcred-build/build.* directories to free up space if the space is not enough for building.
