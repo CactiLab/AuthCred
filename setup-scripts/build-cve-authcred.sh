@@ -18,7 +18,7 @@ mkdir -p "$parent/sources"
 parent=$(cd "$parent" && pwd)
 export SRCDEST="$parent/sources"
 archive="$SRCDEST/asahi-6.5-14.tar.gz"
-local_archive="$root/authcred-kernel/asahi6.5-14.tar.gz"
+local_archive="$root/authcred-kernel/asahi-6.5-14.tar.gz"
 url="https://github.com/AsahiLinux/linux/archive/refs/tags/asahi-6.5-14.tar.gz"
 sha256=a1bd61025ba10a15c7f56d19dae586230b0a655a9a014d0c670714b277645cad
 
