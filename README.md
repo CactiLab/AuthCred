@@ -50,7 +50,6 @@ This artifact contains:
   - Table 4: `performance-evaluation/nbench/raw`
   - Table 5: `performance-evaluation/httpd/raw`
   - Table 6: `performance-evaluation/phoronix/raw`
-    - We will fix several transcript errors in the final version of the paper.
   - Table 7: `performance-evaluation/iouring/raw`
 
 ## Hardware and Software Requirements
