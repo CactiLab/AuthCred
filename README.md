@@ -71,7 +71,7 @@ Please read this section and the corresponding documentation before getting star
 | CVE-2023-2163 replication | The AuthCred kernel and the original kernel, both with the CVE-2023-2163 vulnerability reintroduced |
 | Security evaluation (A1–A5) | The AuthCred kernel with the fault-injection test syscalls |
 
-### Quick Start
+### Quick Start (Use Script to Build Kernels Automatically)
 
 We recommend to use the scripts in `setup-scripts` to set up the environment and install kernels on your Mac device.
 
@@ -105,13 +105,22 @@ Next, compile and install kernels.
 You can run them one by one, or keep reading and only execute a script when you need it.
 After installing, you can delete the ~/authcred-build/build.* directories to free up space if the space is not enough for building.
 
-### Build and Run AuthCred
+### Manually Build Kernels
+
+**Only try this if you fail to use scripts to build the kernels.**
+
+#### Build the Original Kernel
+
+Read `docs/build-original-kernel.md` and follow the instructions to build the unmodified Asahi Linux 6.5-14 kernel, which serves as the baseline for the performance evaluation.
+
+#### Build and Run AuthCred
 
 Read `docs/run-authcred.md` and follow the instructions to install the AuthCred kernel.
 
-### Build the Original Kernel
+#### Kernels for CVE Testing and Security Evaluation
 
-Read `docs/build-original-kernel.md` and follow the instructions to build the unmodified Asahi Linux 6.5-14 kernel, which serves as the baseline for the performance evaluation.
+The following subsections will direct you to manually build these kernels.
+
 
 ### Obtain the AuthCred Source Code
 
