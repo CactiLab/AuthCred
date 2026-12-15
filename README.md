@@ -50,6 +50,7 @@ This artifact contains:
   - Table 4: `performance-evaluation/nbench/raw`
   - Table 5: `performance-evaluation/httpd/raw`
   - Table 6: `performance-evaluation/phoronix/raw`
+    - We will fix several transcript errors in the final version of the paper.
   - Table 7: `performance-evaluation/iouring/raw`
 
 ## Hardware and Software Requirements
@@ -69,6 +70,40 @@ Please read this section and the corresponding documentation before getting star
 | Performance evaluation | The AuthCred kernel and the original Asahi Linux 6.5-14 kernel (baseline) |
 | CVE-2023-2163 replication | The AuthCred kernel and the original kernel, both with the CVE-2023-2163 vulnerability reintroduced |
 | Security evaluation (A1–A5) | The AuthCred kernel with the fault-injection test syscalls |
+
+### Quick Start
+
+We recommend to use the scripts in `setup-scripts` to set up the environment and install kernels on your Mac device.
+
+Please first run `setup-scripts/setup-environment.sh`
+
+```bash
+cd setup-scripts
+./setup-environment.sh
+```
+
+Follow the prompt, if you are required to install m1n1, run
+
+```bash
+./setup-environment.sh --build-m1n1
+```
+or
+```bash
+./setup-environment.sh --install-m1n1
+```
+
+If you install m1n1, reboot your computer.
+
+Next, compile and install kernels.
+
+- Original 6.5-14 kernel: `setup-scripts/build-ori.sh`
+- AuthCred Kernel: `setup-scripts/build-authcred.sh`
+- Original kernel with CVE vulnerability: `setup-scripts/build-cve-ori.sh`
+- Authcred Kernel with CVE vulnerability: `setup-scripts/build-cve-authcred.sh`
+- Security evaluation kernel: `setup-scripts/build-sec-eval.sh`
+
+You can run them one by one, or keep reading and only execute a script when you need it.
+After installing, you can delete the ~/authcred-build/build.* directories to free up space if the space is not enough for building.
 
 ### Build and Run AuthCred
 

@@ -21,42 +21,76 @@ Now boot into your Asahi Alarm Arch Linux system, and do the initial setup just 
 
 ## Compile Kernels on Asahi
 
-The following content will clarify the software versions or Git commit hash we used dating back to the development of AuthCred.
+### Automated build
 
-Boot your Apple device to the Asahi system you just installed.
+#### Environment Setup
 
-### Environment Setup
+From the repository root on an up-to-date Asahi ALARM system, run
+[environment setup](../setup-scripts/setup-environment.sh) as a regular user.
+
+```bash
+bash setup-environment.sh
+```
+
+Setup installs dependencies and clones the pinned recipes into
+`PKGBUILDs/` in this repository. The upstream kernel recipe targets
+6.13.8. The [kernel script](../build-kernels.sh) instead uses the two
+local Asahi Linux 6.5-14 recipes. It selects Rust 1.62.0 for the build
+without changing your default. Both recipes also install Rust 1.85.0.
+
+The kernel packages require `m1n1 >= 1.4.21`. The reference machine had
+`1.4.21-1`. If the installed version satisfies the dependency, skip the
+bootloader step. To rebuild the pinned package without installing it,
+use `bash setup-environment.sh --build-m1n1`.
+
+If setup reports a missing or older version, back up your system first.
+Run `bash setup-environment.sh --install-m1n1` to build and install the
+pinned package. Reboot manually after installation before continuing.
+
+#### Kernels Compilation and Installation
+
+We have 5 experiments kernels, run the corresponding scirpts without using root.
+
+- Original 6.5-14 kernel: `setup-scripts/build-ori.sh`
+- AuthCred Kernel: `setup-scripts/build-authcred.sh`
+- Original kernel with CVE vulnerability: `setup-scripts/build-cve-ori.sh`
+- Authcred Kernel with CVE vulnerability: `setup-scripts/build-cve-authcred.sh`
+- Security evaluation kernel: `setup-scripts/build-sec-eval.sh`
+
+After installing, you can delete the ~/authcred-build/build.* directories to free up space.
+These are building files.
+
+
+### Manual build
+
+The following steps are an alternative to the automated scripts.
+Start each command block at the repository root unless otherwise specified.
 
 #### Install packages
 ```shell
-sudo pacman -Syu linux-asahi-headers rustup patch glibc
-rustup toolchain install 1.62.0
+sudo pacman -S --needed git base-devel pacman-contrib linux-asahi-headers rustup patch glibc
+rustup toolchain install 1.62.0 --component rust-src
+export RUSTUP_TOOLCHAIN=1.62.0
 ```
 
-#### Prepare `PKGBUILDs` (Commit hash: a1436c467ef481ab771f7e07ba32ea90c56b1d38)
+#### Prepare the pinned recipes
+
+Skip this step if setup already cloned the pinned repository.
+
 ```shell
 git clone https://github.com/asahi-alarm/PKGBUILDs.git
-cd PKGBUILDs
-git checkout a1436c467ef481ab771f7e07ba32ea90c56b1d38
+git -C PKGBUILDs checkout --detach a1436c467ef481ab771f7e07ba32ea90c56b1d38
 ```
 
-#### Build `m1n1`
-```shell
-cd PKGBUILDs/m1n1
-makepkg -s
-```
-If the compilation succeeds, you will see the package file in the current directory (`PKGBUILDs/m1n1`), something like `m1n1-1.4.2-1aarch64.pkg.tar.xz`.
-Then, install it and reboot your computer.
-```shell
-sudo pacman -U m1n1-1.4.2-1aarch64.pkg.tar.xz
-```
-After rebooting, type this command in the terminal:
-```shell
-pacman -Qi m1n1
-```
-You will find your version of m1n1, like `1.4.21-1` (just ignore the dash and the following numbers, and note it down as `1.4.21`).
+#### Check the bootloader dependency
 
-**Please note it down, and we will use it later.**
+```shell
+pacman -Q m1n1
+```
+
+If the installed version is older than 1.4.21 or missing, follow the
+bootloader installation instructions above. After rebooting, export
+`RUSTUP_TOOLCHAIN=1.62.0` again in the new shell.
 
 ### Compile and Install the AuthCred Kernel
 
@@ -64,12 +98,7 @@ AuthCred is implemented based on the 6.5-14 Asahi Linux kernel.
 
 #### Kernel Building and Config Files Explained
 
-Go the the `linux-asahi` directory:
-```shell
-cd PKGBUILDs/linux-asahi
-```
-You can see the file `PKGBUILD` and `config`.
-These are the kernel building and config files.
+The `PKGBUILDs/linux-asahi/` directory contains `PKGBUILD` and `config`.
 
 The `PKGBUILD` file specifies the kernel metadata, such as the kernel name and the patch files to use when building.
 
@@ -79,7 +108,7 @@ The `config` file is the kernel configuration file, you can disable and enable o
 
 Copy the AuthCred kernel patch, PKGBUILD, and config files from the `authcred-kernel` directory to your `PKGBUILDs/linux-asahi` directory.
 
-Go to `PKGBUILDs/linux-asahi` for the following steps.
+Run the following commands from the repository root.
 
 ```shell
 cp authcred-kernel/authcred.patch PKGBUILDs/linux-asahi
@@ -88,13 +117,8 @@ cp authcred-kernel/config PKGBUILDs/linux-asahi
 cd PKGBUILDs/linux-asahi
 ```
 
-Open the `PKGBUILDs/linux-asahi/PKGBUILD` file you just copied, find the m1n1 version at Line 10:
-
-```conf
-_m1n1_version=xxx
-```
-
-Replace `xxx` with the m1n1 version you just noted down, for example, `1.4.21`.
+Keep the existing minimum dependency `_m1n1_version=1.4.21`.
+Continue in the same shell in `PKGBUILDs/linux-asahi/`.
 
 #### Compile and Install
 

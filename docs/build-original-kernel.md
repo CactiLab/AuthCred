@@ -18,7 +18,7 @@ Open the `PKGBUILDs/linux-asahi/PKGBUILD` file you just copied, find the m1n1 ve
 _m1n1_version=xxx
 ```
 
-Replace `xxx` with the m1n1 version you just noted down, for example, `1.4.21`.
+Replace `xxx` with the m1n1 version you just noted down, for example, `1.4.21`. (It should be 1.4.21)
 
 ```shell
 cd PKGBUILDs/linux-asahi

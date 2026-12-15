@@ -33,10 +33,6 @@ Simple setuid: 0.2660 microseconds
 -----
 Simple setgid: 0.2603 microseconds
 -----
-Simple setresuid: 0.1303 microseconds
------
-Simple setresgid: 0.1296 microseconds
------
 Simple capget: 0.1246 microseconds
 -----
 Simple capset: 0.2571 microseconds
@@ -75,10 +71,6 @@ Simple getegid: 0.1200 microseconds
 Simple setuid: 0.2614 microseconds
 -----
 Simple setgid: 0.2514 microseconds
------
-Simple setresuid: 0.1303 microseconds
------
-Simple setresgid: 0.1296 microseconds
 -----
 Simple capget: 0.1247 microseconds
 -----
@@ -119,10 +111,6 @@ Simple setuid: 0.2722 microseconds
 -----
 Simple setgid: 0.2632 microseconds
 -----
-Simple setresuid: 0.1303 microseconds
------
-Simple setresgid: 0.1298 microseconds
------
 Simple capget: 0.1246 microseconds
 -----
 Simple capset: 0.2686 microseconds
@@ -161,10 +149,6 @@ Simple getegid: 0.1201 microseconds
 Simple setuid: 0.2602 microseconds
 -----
 Simple setgid: 0.2548 microseconds
------
-Simple setresuid: 0.1303 microseconds
------
-Simple setresgid: 0.1297 microseconds
 -----
 Simple capget: 0.1248 microseconds
 -----
@@ -205,10 +189,6 @@ Simple setuid: 0.2612 microseconds
 -----
 Simple setgid: 0.2573 microseconds
 -----
-Simple setresuid: 0.1303 microseconds
------
-Simple setresgid: 0.1296 microseconds
------
 Simple capget: 0.1248 microseconds
 -----
 Simple capset: 0.2576 microseconds
@@ -247,10 +227,6 @@ Simple getegid: 0.1200 microseconds
 Simple setuid: 0.2567 microseconds
 -----
 Simple setgid: 0.2558 microseconds
------
-Simple setresuid: 0.1303 microseconds
------
-Simple setresgid: 0.1296 microseconds
 -----
 Simple capget: 0.1246 microseconds
 -----
@@ -291,10 +267,6 @@ Simple setuid: 0.2584 microseconds
 -----
 Simple setgid: 0.2600 microseconds
 -----
-Simple setresuid: 0.1303 microseconds
------
-Simple setresgid: 0.1296 microseconds
------
 Simple capget: 0.1248 microseconds
 -----
 Simple capset: 0.2539 microseconds
@@ -333,10 +305,6 @@ Simple getegid: 0.1199 microseconds
 Simple setuid: 0.2626 microseconds
 -----
 Simple setgid: 0.2642 microseconds
------
-Simple setresuid: 0.1295 microseconds
------
-Simple setresgid: 0.1297 microseconds
 -----
 Simple capget: 0.1247 microseconds
 -----
@@ -377,10 +345,6 @@ Simple setuid: 0.2572 microseconds
 -----
 Simple setgid: 0.2558 microseconds
 -----
-Simple setresuid: 0.1295 microseconds
------
-Simple setresgid: 0.1296 microseconds
------
 Simple capget: 0.1247 microseconds
 -----
 Simple capset: 0.2618 microseconds
@@ -419,10 +383,6 @@ Simple getegid: 0.1201 microseconds
 Simple setuid: 0.2645 microseconds
 -----
 Simple setgid: 0.2576 microseconds
------
-Simple setresuid: 0.1303 microseconds
------
-Simple setresgid: 0.1296 microseconds
 -----
 Simple capget: 0.1246 microseconds
 -----
@@ -463,10 +423,6 @@ Simple setuid: 0.2643 microseconds
 -----
 Simple setgid: 0.2576 microseconds
 -----
-Simple setresuid: 0.1303 microseconds
------
-Simple setresgid: 0.1295 microseconds
------
 Simple capget: 0.1248 microseconds
 -----
 Simple capset: 0.2595 microseconds
@@ -505,10 +461,6 @@ Simple getegid: 0.1199 microseconds
 Simple setuid: 0.2600 microseconds
 -----
 Simple setgid: 0.2580 microseconds
------
-Simple setresuid: 0.1304 microseconds
------
-Simple setresgid: 0.1296 microseconds
 -----
 Simple capget: 0.1247 microseconds
 -----
@@ -549,10 +501,6 @@ Simple setuid: 0.2631 microseconds
 -----
 Simple setgid: 0.2627 microseconds
 -----
-Simple setresuid: 0.1303 microseconds
------
-Simple setresgid: 0.1296 microseconds
------
 Simple capget: 0.1248 microseconds
 -----
 Simple capset: 0.2586 microseconds
@@ -591,10 +539,6 @@ Simple getegid: 0.1200 microseconds
 Simple setuid: 0.2617 microseconds
 -----
 Simple setgid: 0.2654 microseconds
------
-Simple setresuid: 0.1303 microseconds
------
-Simple setresgid: 0.1296 microseconds
 -----
 Simple capget: 0.1248 microseconds
 -----
@@ -635,10 +579,6 @@ Simple setuid: 0.2646 microseconds
 -----
 Simple setgid: 0.2595 microseconds
 -----
-Simple setresuid: 0.1302 microseconds
------
-Simple setresgid: 0.1296 microseconds
------
 Simple capget: 0.1247 microseconds
 -----
 Simple capset: 0.2587 microseconds
@@ -677,10 +617,6 @@ Simple getegid: 0.1199 microseconds
 Simple setuid: 0.2617 microseconds
 -----
 Simple setgid: 0.2580 microseconds
------
-Simple setresuid: 0.1302 microseconds
------
-Simple setresgid: 0.1296 microseconds
 -----
 Simple capget: 0.1245 microseconds
 -----
@@ -721,10 +657,6 @@ Simple setuid: 0.2601 microseconds
 -----
 Simple setgid: 0.2627 microseconds
 -----
-Simple setresuid: 0.1303 microseconds
------
-Simple setresgid: 0.1297 microseconds
------
 Simple capget: 0.1247 microseconds
 -----
 Simple capset: 0.2622 microseconds
@@ -763,10 +695,6 @@ Simple getegid: 0.1200 microseconds
 Simple setuid: 0.2605 microseconds
 -----
 Simple setgid: 0.2572 microseconds
------
-Simple setresuid: 0.1302 microseconds
------
-Simple setresgid: 0.1297 microseconds
 -----
 Simple capget: 0.1246 microseconds
 -----
@@ -807,10 +735,6 @@ Simple setuid: 0.2572 microseconds
 -----
 Simple setgid: 0.2547 microseconds
 -----
-Simple setresuid: 0.1303 microseconds
------
-Simple setresgid: 0.1296 microseconds
------
 Simple capget: 0.1246 microseconds
 -----
 Simple capset: 0.2596 microseconds
@@ -849,10 +773,6 @@ Simple getegid: 0.1200 microseconds
 Simple setuid: 0.2627 microseconds
 -----
 Simple setgid: 0.2569 microseconds
------
-Simple setresuid: 0.1302 microseconds
------
-Simple setresgid: 0.1296 microseconds
 -----
 Simple capget: 0.1247 microseconds
 -----
@@ -893,10 +813,6 @@ Simple setuid: 0.2633 microseconds
 -----
 Simple setgid: 0.2589 microseconds
 -----
-Simple setresuid: 0.1302 microseconds
------
-Simple setresgid: 0.1296 microseconds
------
 Simple capget: 0.1247 microseconds
 -----
 Simple capset: 0.2584 microseconds
@@ -935,10 +851,6 @@ Simple getegid: 0.1200 microseconds
 Simple setuid: 0.2640 microseconds
 -----
 Simple setgid: 0.2566 microseconds
------
-Simple setresuid: 0.1302 microseconds
------
-Simple setresgid: 0.1296 microseconds
 -----
 Simple capget: 0.1246 microseconds
 -----
@@ -979,10 +891,6 @@ Simple setuid: 0.2618 microseconds
 -----
 Simple setgid: 0.2575 microseconds
 -----
-Simple setresuid: 0.1303 microseconds
------
-Simple setresgid: 0.1296 microseconds
------
 Simple capget: 0.1246 microseconds
 -----
 Simple capset: 0.2639 microseconds
@@ -1022,10 +930,6 @@ Simple setuid: 0.2619 microseconds
 -----
 Simple setgid: 0.2609 microseconds
 -----
-Simple setresuid: 0.1295 microseconds
------
-Simple setresgid: 0.1296 microseconds
------
 Simple capget: 0.1247 microseconds
 -----
 Simple capset: 0.2588 microseconds
@@ -1064,10 +968,6 @@ Simple getegid: 0.1199 microseconds
 Simple setuid: 0.2607 microseconds
 -----
 Simple setgid: 0.2559 microseconds
------
-Simple setresuid: 0.1303 microseconds
------
-Simple setresgid: 0.1296 microseconds
 -----
 Simple capget: 0.1248 microseconds
 -----

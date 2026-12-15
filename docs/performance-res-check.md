@@ -16,5 +16,5 @@ You can also browse the raw data files.
 - Table 3: `lmbench/micro_bw_tcp_analyzer.py`
 - Table 4: `nbench/nbench_analyzer.py`
 - Table 5: `httpd/httpd_analyzer.py`
-- Table 6: Document the Phoronix result extraction procedure
+- Table 6: `phoronix/raw` contains the data saved by Phoronix
 - Table 7: `iouring/analyze-sessions-1.py`

@@ -24,29 +24,31 @@ def print_res(label, l):
     print()
     return mean
 
-def main():
+def analyze(root_dir, system_name):
     mean_list = []
-    # root_dir = './raw/authcred'
-    root_dir = './raw/baseline'
     file_name = 'httpd_1000_1000'
-    m = print_res(file_name, one_file(root_dir + '/' + file_name + '.txt'))
+    m = print_res(system_name + ' ' + file_name, one_file(root_dir + '/' + file_name + '.txt'))
     mean_list.append(m)
     file_name = 'httpd_1000_10'
-    m = print_res(file_name, one_file(root_dir + '/' + file_name + '.txt'))
+    m = print_res(system_name + ' ' + file_name, one_file(root_dir + '/' + file_name + '.txt'))
     mean_list.append(m)
     file_name = 'httpd_1000_1'
-    m = print_res(file_name, one_file(root_dir + '/' + file_name + '.txt'))
+    m = print_res(system_name + ' ' + file_name, one_file(root_dir + '/' + file_name + '.txt'))
     mean_list.append(m)
     file_name = 'httpd_500_1000'
-    m = print_res(file_name, one_file(root_dir + '/' + file_name + '.txt'))
+    m = print_res(system_name + ' ' + file_name, one_file(root_dir + '/' + file_name + '.txt'))
     mean_list.append(m)
     file_name = 'httpd_500_10'
-    m = print_res(file_name, one_file(root_dir + '/' + file_name + '.txt'))
+    m = print_res(system_name + ' ' + file_name, one_file(root_dir + '/' + file_name + '.txt'))
     mean_list.append(m)
     file_name = 'httpd_500_1'
-    m = print_res(file_name, one_file(root_dir + '/' + file_name + '.txt'))
+    m = print_res(system_name + ' ' + file_name, one_file(root_dir + '/' + file_name + '.txt'))
     mean_list.append(m)
     print("mean: " + str(mean_list))
+
+def main():
+    analyze('./raw/baseline', "Baseline")
+    analyze('./raw/authcred', "AuthCred")
 
 if __name__ == '__main__':
     main()

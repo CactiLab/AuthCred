@@ -1,8 +1,6 @@
 import statistics
 
-def main():
-    path = './raw/authcred.txt'
-    # path = './raw/baseline.txt'
+def analyze(path):
     acc = []
     for i in range(10):
         acc.append([])
@@ -18,12 +16,13 @@ def main():
             line_number = 1
     f.close()
 
-    print(acc)
+    # print(acc)
 
     counter = 0
     res = []
     for l in acc:
         print(str(counter))
+        print_label(counter)
         counter += 1
         if len(l) == 0:
             res.append(None)
@@ -35,6 +34,34 @@ def main():
         res.append(statistics.mean(l))
     print(res)
 
+def print_label(index):
+    match index:
+        case 0:
+            print("NUMERIC SORT")
+        case 1:
+            print("STRING SORT")
+        case 2:
+            print("BITFIELD")
+        case 3:
+            print("FP EMULATION")
+        case 4:
+            print("FOURIER")
+        case 5:
+            print("ASSIGNMENT")
+        case 6:
+            print("IDEA")
+        case 7:
+            print("HUFFMAN")
+        case 8:
+            print("NEURAL NET")
+        case 9:
+            print("LU DECOMPOSITION")
+
+def main():
+    print("Baseline")
+    analyze('./raw/baseline.txt')
+    print("AuthCred")
+    analyze('./raw/authcred.txt')
 
 if __name__ == '__main__':
     main()

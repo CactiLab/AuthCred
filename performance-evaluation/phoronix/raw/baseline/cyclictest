@@ -1,0 +1,18 @@
+  <Result>
+    <Identifier>pts/cyclictest-1.0.0</Identifier>
+    <Title>Cyclictest</Title>
+    <AppVersion>0.84</AppVersion>
+    <Arguments>-t1 -p 80 -i 10000 -l 10000</Arguments>
+    <Description>Test Case: POSIX Timer, Interval 10000 ms, 10000 Loops</Description>
+    <Scale>ms Average</Scale>
+    <Proportion>LIB</Proportion>
+    <DisplayFormat>BAR_GRAPH</DisplayFormat>
+    <Data>
+      <Entry>
+        <Identifier>Apple M1 - llvmpipe - Apple MacBook Air (M1 2020)</Identifier>
+        <Value>8</Value>
+        <RawString>8:8:8:8:8:8:8:8:8:8:8:8:8:8:8:8:8:8:8:8</RawString>
+        <JSON>{"compiler-options":{"compiler-type":"CC","compiler":"gcc","compiler-options":"-O2 -lrt -lpthread -lrttest"},"test-run-times":"100.16:100.11:100.10:100.10:100.10:100.11:100.10:100.11:100.11:100.11:100.10:100.11:100.10:100.11:100.10:100.10:100.11:100.10:100.11:100.10"}</JSON>
+      </Entry>
+    </Data>
+  </Result>
